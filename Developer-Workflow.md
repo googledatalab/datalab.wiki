@@ -10,6 +10,7 @@ All DataLab contributions are made via GitHub pull requests. Contributors are ex
 * Master is assumed to always be stable and deployable. Work should be completed in branches or forks.
 * Pull requests should always be submitted against the master branch.
 * A pull requests represents a completed work item, or bug fix, but can be submitted anytime to trigger review or discussion of the work as it progresses.
+* Pull requests are merged once they've been reviewed, and feedback has been addressed.
 
 ## Developer configuration
 Make sure you've setup your git configuration appropriately to identify yourself as the author of your commits.
