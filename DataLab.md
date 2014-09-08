@@ -1,4 +1,4 @@
-Thanks for your interest in the DataLab repository. This wiki provides information about working with the repository and the sources, as well as contributing to the project.
+Welcome to the wiki for the DataLab repository. This wiki provides information about the project, and working within its repository. 
 
 # Resources
 
