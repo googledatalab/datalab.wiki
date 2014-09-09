@@ -37,7 +37,10 @@ The assumption here is you have locally cloned the repository. The following are
     git pull --rebase
     git checkout feature/<feature name>
     git rebase master
-    git push origin feature/<feature name>
+    # The -u options allows you to just "git push" for subsequent commits on this feature branch
+    git push -u origin feature/<feature name>
+    # <more changes, subsequent local commit>
+    git push # pushes to origin/feature/<feature name>
 
     # Once ready for review/discussion, submit a pull request via GitHub.
     # Make sure you've followed style guidelines, added and run tests as
