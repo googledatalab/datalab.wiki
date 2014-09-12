@@ -30,10 +30,10 @@ DataLab is designed to be run within the cloud, specifically on Google Compute E
 ## Running IPython quickly
 IPython notebooks can be used to work against BigQuery APIs provided by DataLab.
 
-    # Run ipython against an in-memory notebook model
+    # Run ipython with (transient) in-memory notebooks
     ipym.sh
 
-    # Run ipython against a Google Cloud Storage-based notebook persistence
+    # Run ipython with notebooks in a cloud storage bucket
     ipyc.sh
 
 Check out the sample notebooks in the sample directory to get started.
