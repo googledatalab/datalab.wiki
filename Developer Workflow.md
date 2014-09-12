@@ -25,29 +25,33 @@ The assumption here is you have locally cloned the repository. The following are
     cd <your local repository>
     git checkout master
     git pull --rebase --prune
-    git checkout -b feature/<feature name>   (or issue/issue_# for issues)
+    git checkout -b <branch name>
 
     # Work on your changes and commit locally
     git add .
     git commit -m "Short descriptive text"
     ...
 
-    # Stay in sync with master, and push to your branch/fork often as you progress
+    # Stay in sync with master, and push to your branch/fork
+    # often as you progress.
     git checkout master
     git pull --rebase
-    git checkout feature/<feature name>
+    git checkout <branch name>
     git rebase master
-    # The -u options allows you to just "git push" for subsequent commits on this feature branch
-    git push -u origin feature/<feature name>
-    # <more changes, subsequent local commit>
-    git push # pushes to origin/feature/<feature name>
+    git push -u origin <branch name>
+    ...
 
-    # Once ready for review/discussion, submit a pull request via GitHub.
-    # Make sure you've followed style guidelines, added and run tests as
-    # appropriate.
-    # Address feedback and review comments by committing locally
-    # and pushing (to update the pull request)
+    # Once ready for review, submit a pull request via GitHub.
+    # Make sure you've followed style guidelines, added and run
+    # tests as appropriate.
+    # Address feedback and review comments by committing
+    # locally and pushing (to update the pull request)
 
     # Cleanup your local history to prepare for merging
     git rebase -i origin/master
-    git push --force origin feature/<feature_name>
+    git push --force origin <branch_name>
+
+## Branches
+Here is the simple naming convention when creating branches:
+* feature/<feature_name> - for feature sized work
+* issues/issue_# - for addressing specific issues
