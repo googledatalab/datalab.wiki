@@ -53,5 +53,5 @@ The assumption here is you have locally cloned the repository. The following are
 
 ## Branches
 Here is the simple naming convention when creating branches:
-* feature/<feature_name> - for feature sized work
+* feature/&lt;feature_name&gt; - for feature sized work
 * issues/issue_# - for addressing specific issues
