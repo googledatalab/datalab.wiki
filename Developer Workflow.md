@@ -38,6 +38,7 @@ The assumption here is you have locally cloned the repository. The following are
     git pull --rebase
     git checkout <branch name>
     git rebase master
+    git pull --rebase
     git push -u origin <branch name>
     ...
 
