@@ -21,6 +21,7 @@
 
 #### User goal 
 * User can add/remove/re-order cells as desired and execute any particular cell at-will (in any order)
+* User can create/modify Markdown-based documentation cells within DataLab UI
 
 
 ----
