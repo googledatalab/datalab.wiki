@@ -9,10 +9,13 @@
 * Single user session
 * Single kernel instance
 
-## Notebook persistence and import/export
+## Notebook management/persistence
 
-#### User goal
-* User notebooks are persisted to an external service (e.g., GCS, hosted git repo), allowing user to export/import their notebooks
+#### User goals
+* User notebooks are persisted to an external service (e.g., GCS, hosted git repo)
+* User can enumerate their notebooks within the DataLab UI and open any one for editing
+* User can create/delete notebooks from within the DataLab UI
+* User can import/export notebooks via persistence service (e.g., within GCS UI)
 
 ## Dynamic notebook cells
 
@@ -33,3 +36,5 @@ User can have any number of notebooks open on the VM and work with them simultan
 
 #### User goal
 User can work with at least one other language besides Python in their notebooks
+
+## Notebook index
