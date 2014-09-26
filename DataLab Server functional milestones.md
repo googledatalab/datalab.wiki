@@ -1,3 +1,5 @@
+TODO: re-rank these based upon OKR priorities
+
 ## Functional end-to-end
 
 #### User goal
