@@ -38,4 +38,3 @@ User can have any number of notebooks open on the VM and work with them simultan
 #### User goal
 User can work with at least one other language besides Python in their notebooks
 
-## Notebook index
