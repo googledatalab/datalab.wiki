@@ -31,7 +31,7 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 
 * Minimal user session client
   * Implements client-server messaging protocol
-  * Manages websocket connections
+  * Manages websocket connections for a single user session
 
 # Notebook management/persistence
 
