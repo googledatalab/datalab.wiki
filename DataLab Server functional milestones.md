@@ -11,27 +11,27 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 
 ## Tasks
 * Minimal kernel client
-** Implements IPython kernel messaging protocol
-** Manages kernel process lifecycle
-** Manages zmq sockets for shell and iopub channel kernel communication
+  * Implements IPython kernel messaging protocol
+  * Manages kernel process lifecycle
+  * Manages zmq sockets for shell and iopub channel kernel communication
 
 * Minimal kernel manager
-** Manages N kernels (via kernel clients)
-** Provides kernel resource management (create/list/get/destroy) (NodeJS) API
-** Exposes a kernel HTTP API for CRUD operations on kernel resources
+  * Manages N kernels (via kernel clients)
+  * Provides kernel resource management (create/list/get/destroy) (NodeJS) API
+  * Exposes a kernel HTTP API for CRUD operations on kernel resources
 
 * Minimal message broker
-** Maintains mapping of (user) sessions to kernels
-** Forwards incoming events/messages between user sessions and kernels
-** Provides hooks for server-side plugin components
+  * Maintains mapping of (user) sessions to kernels
+  * Forwards incoming events/messages between user sessions and kernels
+  * Provides hooks for server-side plugin components
 
 * Minimal user session manager
-** Manages N user sessions (via websocket clients)
-** Provides user session resource management (create/list/get/destroy) (NodeJS) API
+  * Manages N user sessions (via websocket clients)
+  * Provides user session resource management (create/list/get/destroy) (NodeJS) API
 
 * Minimal user session client
-** Implements client-server messaging protocol
-** Manages websocket connections
+  * Implements client-server messaging protocol
+  * Manages websocket connections
 
 # Notebook management/persistence
 
