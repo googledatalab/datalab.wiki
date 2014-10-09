@@ -10,6 +10,8 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 * No persistence of underlying notebook
 
 ## Tasks
+
+#### Server-side
 * Minimal kernel client
   * Implements IPython kernel messaging protocol
   * Manages kernel process lifecycle
@@ -30,8 +32,20 @@ Task backlog for achieving a series of functional milestones within the DataLab 
   * Provides user session resource management (create/list/get/destroy) (NodeJS) API
 
 * Minimal user session client
-  * Implements client-server messaging protocol
+  * Implements client-server messaging protocol (server-side part)
   * Manages websocket connections for a single user session
+
+#### Client-side
+* Minimal DataLab server client
+  * Implements client-server messaging protocol (client-side part)
+  * Manages websocket connections to server
+
+* Notebook page controller
+  * Sets up UI event handling for the page
+  * Forwards/translates UI events to DataLab server client
+  * Translates events originating from DataLab server (via client) to UI updates
+
+
 
 # Notebook management/persistence
 
