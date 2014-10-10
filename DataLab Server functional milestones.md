@@ -16,49 +16,48 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 * ~~Client-side dependency management~~
   * ~~Provides dynamic/on-demand loading of client-side components~~
 
-* ~~Minimal code cell widget~~
-  * ~~Provides a code editing region~~
-  * ~~Provides a rich output region, minimally supporting HTML~~
-
-* ~~Minimal UI/page scaffolding~~
+* ~~UI/page scaffolding~~
   * ~~Organize page content into common header/main content regions~~
   * ~~Provides page chrome and base styling for content~~
 
-* Minimal notebook page controller
+* ~~Code cell widget~~
+  * ~~Provides a code editing region~~
+  * ~~Provides a rich output region, minimally supporting HTML~~
+
+* Notebook page controller
   * Sets up UI event handling for the page
   * Forwards/translates UI events to DataLab server client
   * Translates events originating from DataLab server (via client) to UI updates
   * Manages sub-controllers/directives for necessary page components (cells, controls, etc.)
 
-* Minimal DataLab server client
+* DataLab server client
   * Implements client-server messaging protocol (client-side part)
   * Manages websocket connections to server
 
 
 #### Server-side
-* ~~Minimal kernel client~~
-  * ~~Implements IPython kernel messaging protocol~~
-  * ~~Manages kernel process lifecycle~~
-  * ~~Manages zmq sockets for shell and iopub channel kernel communication~~
+* User session client
+  * Implements client-server messaging protocol (server-side part)
+  * Manages websocket connections for a single user session
 
-* Minimal kernel manager
-  * Manages N kernels (via kernel clients)
-  * Provides kernel resource management (create/list/get/destroy) (NodeJS) API
-  * Exposes a kernel HTTP API for CRUD operations on kernel resources
+* User session manager
+  * Manages N user sessions (via websocket clients)
+  * Provides user session resource management (create/list/get/destroy) (NodeJS) API
 
-* Minimal message broker
+* Message broker
   * Maintains mapping of (user) sessions to kernels
   * Forwards incoming events/messages between user sessions and kernels
   * Provides hooks for server-side plugin components
 
-* Minimal user session manager
-  * Manages N user sessions (via websocket clients)
-  * Provides user session resource management (create/list/get/destroy) (NodeJS) API
+* Kernel manager
+  * Manages N kernels (via kernel clients)
+  * Provides kernel resource management (create/list/get/destroy) (NodeJS) API
+  * Exposes a kernel HTTP API for CRUD operations on kernel resources
 
-* Minimal user session client
-  * Implements client-server messaging protocol (server-side part)
-  * Manages websocket connections for a single user session
-
+* ~~Kernel client~~
+  * ~~Implements IPython kernel messaging protocol~~
+  * ~~Manages kernel process lifecycle~~
+  * ~~Manages zmq sockets for shell and iopub channel kernel communication~~
 
 
 # Notebook management/persistence
@@ -69,24 +68,78 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 * User can create/delete notebooks from within the DataLab UI
 * User can import/export notebooks via persistence service (e.g., within GCS UI)
 
+## Tasks
+
+#### Client-side
+* Notebook index/navigation page (i.e., /notebooks)
+  * Enumerates links for the notebooks/content available within the DataStudio project
+  * Provides per-notebook kernel shutdown controls
+  * Provides notebook resource management UI (CRUD)
+
+#### Server-side
+* Notebook/content manager
+  * Provides resource management NodeJS API for notebooks/content (CRUD)
+  * Exposes a notebook HTTP API for CRUD operations on notebooks
+  * Uses GCS for notebook/content persistence
+
 # Dynamic notebook cells
 
 ## User goals
 * User can add/remove/re-order cells as desired and execute any particular cell at-will (in any order)
 * User can create/modify Markdown-based documentation cells within DataLab UI
 
+## Tasks
+
+#### Client-side
+* Notebook controller
+  * Manages modifications to the state of the notebook JSON data structure
+  * Supports adding/removing cells via UI control(s)
+  * Support re-arranging cells via some UI control(s)
+
+* Markdown cell widget
+  * Supports writing Markdown content within a text editor region
+  * Renders Markdown to HTML
+  * Can transition between edit/view modes (and back)
+
+* Code cell widget
+  * Supports (generic) cell-level controls
+    * Execute
+    * Clear output
+
+
 
 ----
 ###### *No implicit priority ordering beyond this marker*
 ----
 
-# Multi-kernel support
-
-## User goals
-* User can have any number of notebooks open on the VM and work with them simultaneously.
-
 # Multi-language support
 
 ## User goals
 * User can work with at least one other language besides Python in their notebooks
+
+# Dataflow authoring support
+TODO
+
+
+# Miscellaneous tasks
+Work that hasn't been slotted into a particular functional milestone.
+
+#### Client-side
+
+* Notebook editor page toolbar
+  * Provides layout/slots for notebook-level controls/widgets
+  * Directives/controllers for implementing notebook-level controls
+    * Execute
+    * Test
+    * Clear all outputs
+    * Custom action
+    * Kernel status indicator
+
+#### Server-side
+
+* Kernel client
+  * Supports health checking (heartbeat channel)
+  * Supports  kernel control channel
+
+
 
