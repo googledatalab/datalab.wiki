@@ -2,7 +2,7 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 
 # Milestones
 * [Q3 2014](Milestone-Q3-2014)
-* [DataLab server functional milestones](DataLab-Server-functional-milestones)
+* [DataLab functional milestones](DataLab-Server-functional-milestones)
 
 # Resources
 * [Development Environment](Development-Environment)
