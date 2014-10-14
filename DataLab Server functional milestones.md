@@ -49,10 +49,10 @@ Task backlog for achieving a series of functional milestones within the DataLab 
   * Forwards incoming events/messages between user sessions and kernels
   * Provides hooks for server-side plugin components
 
-* Kernel manager
-  * Manages N kernels (via kernel clients)
-  * Provides kernel resource management (create/list/get/destroy) (NodeJS) API
-  * Exposes a kernel HTTP API for CRUD operations on kernel resources
+* ~~Kernel manager~~
+  * ~~Manages N kernels (via kernel clients)~~
+  * ~~Provides kernel resource management (create/list/get/destroy) (NodeJS) API~~
+  * ~~Exposes a kernel HTTP API for CRUD operations on kernel resources~~
 
 * ~~Kernel client~~
   * ~~Implements IPython kernel messaging protocol~~
