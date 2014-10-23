@@ -36,18 +36,20 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 
 
 #### Server-side
-* User session client
+* User connection
   * Implements client-server messaging protocol (server-side part)
-  * Manages websocket connections for a single user session
+  * Manages socket.io connections for a single user connection
 
-* User session manager
-  * Manages N user sessions (via websocket clients)
-  * Provides user session resource management
+* User connection manager
+  * Manages the set of active user connections
+  * Handles connection lifecycle (wraps socket.io bits) and sets up connection event handling
+
+* Session
+  * Binds together a user connection and a kernel connection and routes messages through the message broker
 
 * Message broker
-  * Maintains mapping of (user) sessions to kernels
-  * Forwards incoming events/messages between user connections and kernels
-  * Provides hooks for messaging middleware
+  * Establishes new sessions and maintains the set of active sessions
+  * Provides hooks for message middleware (e.g., for logging/tracing/etc.)
 
 * ~~Kernel manager~~
   * ~~Manages N kernels (via kernel clients)~~
