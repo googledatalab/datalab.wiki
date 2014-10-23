@@ -42,12 +42,12 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 
 * User session manager
   * Manages N user sessions (via websocket clients)
-  * Provides user session resource management (create/list/get/destroy) (NodeJS) API
+  * Provides user session resource management
 
 * Message broker
   * Maintains mapping of (user) sessions to kernels
-  * Forwards incoming events/messages between user sessions and kernels
-  * Provides hooks for server-side plugin components
+  * Forwards incoming events/messages between user connections and kernels
+  * Provides hooks for messaging middleware
 
 * ~~Kernel manager~~
   * ~~Manages N kernels (via kernel clients)~~
