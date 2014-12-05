@@ -10,19 +10,23 @@ Once you've cloned the repository locally, you'll need to setup your environment
     source ./tools/initenv.sh
 
 ## Dependencies
-* Build system - Gradle 2.0
+* Build system - [Gradle](http://gradle.org/) 2.0
 * Java - Java 1.7
-* JavaScript - NodeJS 0.10.x, TypeScript 1.0
-* Docker
-* SDKs - gcloud
-* Tools - ipython
+* JavaScript - [NodeJS](http://nodejs.org/) 0.10.x, TypeScript 1.0
+* [Docker](https://www.docker.com/)
+* SDKs - [gcloud](https://cloud.google.com/sdk/)
+* Tools - ipython (and associated python dependencies - see below)
+
+## Python Environment
+On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a full python distribution ... like the [Anaconda](http://continuum.io/downloads) one. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
 
 # Running Locally
 DataLab is designed to be run within the cloud, specifically on Google Compute Engine and using Google Cloud Platform services. It relies on the metadata service available within the cloud to resolve contextual information such as current project id, and retrieve tokens to authorize cloud API calls. A tool is included in the repository to simulate this metadata service. Run the following commands:
 
-    # Setup gcloud (once)
+    # Setup gcloud (once usually suffices, unless you need to change projects)
     gcloud auth login
     gcloud config set project <your cloud project>
+    gcloud config set compute/zone <zone name - eg. us-central1-a>
 
     # Start local emulation of metadata service
     node ./tools/metadata/server.js
