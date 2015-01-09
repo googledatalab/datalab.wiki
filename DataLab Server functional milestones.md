@@ -1,6 +1,7 @@
 Task backlog for achieving a series of functional milestones within the DataLab (notebook) Server
 
-# Functional end-to-end [**Completed Q4 2014**]
+# Functional end-to-end 
+[**Completed Q4 2014**]
 
 ## User goals
 * User can execute python code from within the UI and see the output/result of the executed code statement(s)
