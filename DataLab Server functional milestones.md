@@ -1,6 +1,6 @@
 Task backlog for achieving a series of functional milestones within the DataLab (notebook) Server
 
-# Functional end-to-end
+# Functional end-to-end [**Completed Q4 2014**]
 
 ## User goals
 * User can execute python code from within the UI and see the output/result of the executed code statement(s)
@@ -24,11 +24,11 @@ Task backlog for achieving a series of functional milestones within the DataLab 
   * ~~Provides a code editing region~~
   * ~~Provides a rich output region, minimally supporting HTML~~
 
-* Notebook page controller
-  * Sets up UI event handling for the page
-  * Forwards/translates UI events to DataLab server client
-  * Translates events originating from DataLab server (via client) to UI updates
-  * Manages sub-controllers/directives for necessary page components (cells, controls, etc.)
+* ~~Notebook page controller~~
+  * ~~Sets up UI event handling for the page~~
+  * ~~Forwards/translates UI events to DataLab server client~~
+  * ~~Translates events originating from DataLab server (via client) to UI updates~~
+  * ~~Manages sub-controllers/directives for necessary page components (cells, controls, etc.)~~
 
 * DataLab server client
   * Implements client-server messaging protocol (client-side part)
@@ -36,20 +36,20 @@ Task backlog for achieving a series of functional milestones within the DataLab 
 
 
 #### Server-side
-* User connection
-  * Implements client-server messaging protocol (server-side part)
-  * Manages socket.io connections for a single user connection
+* ~~User connection~~
+  * ~~Implements client-server messaging protocol (server-side part)~~
+  * ~~Manages socket.io connections for a single user connection~~
 
-* User connection manager
-  * Manages the set of active user connections
-  * Handles connection lifecycle (wraps socket.io bits) and sets up connection event handling
+* ~~User connection manager~~
+  * ~~Manages the set of active user connections~~
+  * ~~Handles connection lifecycle (wraps socket.io bits) and sets up connection event handling~~
 
-* Session
-  * Binds together a user connection and a kernel connection and routes messages through the message broker
+* ~~Session~~
+  * ~~Binds together a user connection and a kernel connection and routes messages through the message broker~~
 
-* Message broker
-  * Establishes new sessions and maintains the set of active sessions
-  * Provides hooks for message middleware (e.g., for logging/tracing/etc.)
+* ~~Session manager~~
+  * ~~Establishes new sessions and maintains the set of active sessions~~
+  * ~~Provides hooks for message middleware (e.g., for logging/tracing/etc.)~~
 
 * ~~Kernel manager~~
   * ~~Manages N kernels (via kernel clients)~~
@@ -107,41 +107,5 @@ Task backlog for achieving a series of functional milestones within the DataLab 
   * Supports (generic) cell-level controls
     * Execute
     * Clear output
-
-
-
-----
-###### *No implicit priority ordering beyond this marker*
-----
-
-# Multi-language support
-
-## User goals
-* User can work with at least one other language besides Python in their notebooks
-
-# Dataflow authoring support
-TODO
-
-
-# Miscellaneous tasks
-Work that hasn't been slotted into a particular functional milestone.
-
-#### Client-side
-
-* Notebook editor page toolbar
-  * Provides layout/slots for notebook-level controls/widgets
-  * Directives/controllers for implementing notebook-level controls
-    * Execute
-    * Test
-    * Clear all outputs
-    * Custom action
-    * Kernel status indicator
-
-#### Server-side
-
-* Kernel client
-  * Supports health checking (heartbeat channel)
-  * Supports  kernel control channel
-
 
 
