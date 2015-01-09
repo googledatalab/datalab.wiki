@@ -31,9 +31,9 @@ Task backlog for achieving a series of functional milestones within the DataLab 
   * ~~Translates events originating from DataLab server (via client) to UI updates~~
   * ~~Manages sub-controllers/directives for necessary page components (cells, controls, etc.)~~
 
-* DataLab server client
-  * Implements client-server messaging protocol (client-side part)
-  * Manages websocket connections to server
+* ~~DataLab server client~~
+  * ~~Implements client-server messaging protocol (client-side part)~~
+  * ~~Manages websocket connections to server~~
 
 
 #### Server-side
