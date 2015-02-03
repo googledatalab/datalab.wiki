@@ -35,8 +35,8 @@ The steps below start the docker container assuming boot2docker is up and runnin
     cd $REPO_DIR/sources/docker/ipythonlocal
     ./build.sh
 
-   cd $REPO_DIR/deploy/ipython
-   ./local.sh
+    cd $REPO_DIR/deploy/ipython
+    ./local.sh
 
 To connect to the server (using an ssh tunnel) running inside the docker container:
 
