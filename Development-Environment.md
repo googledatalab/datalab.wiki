@@ -10,12 +10,12 @@ Once you've cloned the repository locally, you'll need to setup your environment
     source ./tools/initenv.sh
 
 ## Dependencies
-* Build system - [Gradle](http://gradle.org/) 2.0
 * Java - Java 1.7
 * JavaScript - [NodeJS](http://nodejs.org/) 0.10.x, TypeScript 1.0
 * [Docker](https://www.docker.com/)
 * SDKs - [gcloud](https://cloud.google.com/sdk/)
 * Tools - ipython (and associated python dependencies - see below)
+* Pkg-config (for building DataLab server - see below)
 
 ## Python Environment
 On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a full python distribution ... like the [Anaconda](http://continuum.io/downloads) one. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
@@ -44,3 +44,13 @@ IPython notebooks can be used to work against BigQuery APIs provided by DataLab.
     ipy.sh <path to local notebooks dir>
 
 Check out the sample notebooks in the sample directory to get started.
+
+## Installing 0mq on OS X
+DataLab Server has a dependency on the 0mq messaging library used for communicating with language kernels via the IPython protocol. However, installing the bindings for [0mq available from NPM](https://www.npmjs.com/package/zmq) requires that the 0mq library already be installed and that pkg-config be available. Steps to setup:
+
+* First setup prereqs
+  - Install Homebrew (http://brew.sh/)
+  - Install zeromq library and pkg-config: `brew install zeromq`
+* Next setup the environment
+  - Make sure pkg-config is available by adding Homebrew's binary path to `$PATH`: `PATH=$PATH:/usr/local/bin` (add this to your `~/.bashrc` configuration file)
+  - Verify that pkg-config is available: `which pkg-config`
