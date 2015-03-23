@@ -9,19 +9,44 @@ Once you've cloned the repository locally, you'll need to setup your environment
     # Run once per command prompt to setup environment vars etc.
     source ./tools/initenv.sh
 
-## Dependencies
+# Dependencies
+
+* Python 2.7.x
+* IPython 2.4.1 and associated dependencies, along with various python packages
+* NodeJs [NodeJS](http://nodejs.org/) 0.10.x and JavaScript build tools (TypeScript 1.0)
 * Java - Java 1.7
-* JavaScript - [NodeJS](http://nodejs.org/) 0.10.x, TypeScript 1.0
-* [Docker](https://www.docker.com/)
 * SDKs - [gcloud](https://cloud.google.com/sdk/)
-* Tools - ipython (and associated python dependencies - see below)
-* Pkg-config (for building DataLab server - see below)
+* [Docker](https://www.docker.com/)
 
 ## Python Environment
-On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a full python distribution ... like the [Anaconda](http://continuum.io/downloads) one. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
+On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a python distribution ... like the [miniconda](http://conda.pydata.org/miniconda.html). This allows easy setup of python and required dependencies. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
 
-# Running Locally
-DataLab is designed to be run within the cloud, specifically on Google Compute Engine and using Google Cloud Platform services. It relies on the metadata service available within the cloud to resolve contextual information such as current project id, and retrieve tokens to authorize cloud API calls. A tool is included in the repository to simulate this metadata service. Run the following commands:
+    # On Mac
+    wget -O ~/miniconda.sh http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
+    chmod +x ~/miniconda.sh && ~/miniconda.sh
+    ~/miniconda/bin/conda update -all -y
+    ~/miniconda/bin/conda install -y \
+        pip ipython=2.4.1 jinja2 pyzmq tornado \
+        matplotlib seaborn numpy pandas scipy scikit-learn \
+        requests mock
+
+    # Add this to your ~/.bashrc
+    export PATH=~/miniconda/bin:$PATH
+
+## ZMQ
+
+You'll also need ZMQ. First, install Homebrew (http://brew.sh/). Then install zeromq library and pkg-config
+
+    brew install zeromq
+
+Make sure pkg-config is available by adding Homebrew's binary path to your path
+
+    export PATH=$PATH:/usr/local/bin
+    # verify pkg-config is on the path via `which pkg-config`
+
+## Google Cloud SDK
+
+Additionally you'll need the Google Cloud SDK locally installed and configured.
 
     # Setup gcloud (once usually suffices, unless you need to change projects)
     gcloud auth login
@@ -31,7 +56,7 @@ DataLab is designed to be run within the cloud, specifically on Google Compute E
     # Start local emulation of metadata service
     node ./tools/metadata/server.js
 
-## Running IPython quickly
+# Running IPython quickly
 IPython notebooks can be used to work against BigQuery APIs provided by DataLab.
 
     # Run ipython with (transient) in-memory notebooks
@@ -44,13 +69,3 @@ IPython notebooks can be used to work against BigQuery APIs provided by DataLab.
     ipy.sh <path to local notebooks dir>
 
 Check out the sample notebooks in the sample directory to get started.
-
-## Installing 0mq on OS X
-DataLab Server has a dependency on the 0mq messaging library used for communicating with language kernels via the IPython protocol. However, installing the bindings for [0mq available from NPM](https://www.npmjs.com/package/zmq) requires that the 0mq library already be installed and that pkg-config be available. Steps to setup:
-
-* First setup prereqs
-  - Install Homebrew (http://brew.sh/)
-  - Install zeromq library and pkg-config: `brew install zeromq`
-* Next setup the environment
-  - Make sure pkg-config is available by adding Homebrew's binary path to `$PATH`: `PATH=$PATH:/usr/local/bin` (add this to your `~/.bashrc` configuration file)
-  - Verify that pkg-config is available: `which pkg-config`
