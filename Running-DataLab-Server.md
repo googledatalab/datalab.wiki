@@ -20,7 +20,11 @@ cd $REPO_DIR;
 #### Create a new .ipynb on demand
 Because the DataLab server lacks a file browser to create new `.ipynb`s at the moment, you can type an arbitrary notebook path into the browser, refresh the page, and get a clean starter notebook. 
 
-For example, to create a notebook called `foo.ipynb`, you can navigate to this url (assuming the server is already running): `http://localhost:9000/#/notebooks/foo.ipynb` (make sure to refresh the page after entering the url).
+For example, to create a notebook called `foo.ipynb`, you can navigate to this url (assuming the server is already running): 
+
+`http://localhost:9000/#/notebooks/foo.ipynb`
+
+**(make sure to refresh the page after entering the url)**.
 
 ## Filing Bugs
 Please file any bugs using the labels `area.server` and `bug` in the issue tracker. For UI display bugs, screenshots are helpful for verifying. On OS X, you can screenshot the current window via `Cmd-Shift-4` followed by `Space` (saves screenshot to desktop by default).
