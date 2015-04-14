@@ -8,7 +8,7 @@
 * ggplot==0.6.5
 * matplotlib==1.4.0
 
-### Proposed additions
+#### Proposed additions
 * seaborn
 
 ## Data analysis and ML
