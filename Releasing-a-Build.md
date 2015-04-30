@@ -12,9 +12,9 @@ In order to ensure we don't pick up any uncommitted changes, the first step is t
 # Step 2 - Creating a Build
 
     cd $REPO_DIR/sources
-    gradle build
+    ./build.sh
 
-    cd $REPO_DIR/docker/ipython
+    cd $REPO_DIR/sources/docker/ipython
     ./build.sh latest
 
 TODO:
