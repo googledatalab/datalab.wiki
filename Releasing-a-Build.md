@@ -74,4 +74,4 @@ For a specific tag:
 
     ./vm.sh <vm-name> <machine-type> <tag>
 
-where <vm-name> is some name, <machine-type> is a machine type like n1-standard-1, and <tag> is the tag used for the container.
+where \<vm-name\> is some name, \<machine-type\> is a machine type like n1-standard-1, and \<tag\> is the tag used for the container.
