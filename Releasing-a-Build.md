@@ -69,3 +69,9 @@ Switch to another project, the one that will contain the VM, and run the deploym
     ./vm.sh latest <vm-name>
 
 This should open up a browser navigating to the local port opened via an SSH tunnel to the resulting VM.
+
+For a specific tag:
+
+    ./vm.sh <vm-name> <machine-type> <tag>
+
+where <vm-name> is some name, <machine-type> is a machine type like n1-standard-1, and <tag> is the tag used for the container.
