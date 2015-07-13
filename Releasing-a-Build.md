@@ -25,7 +25,7 @@ In order to ensure we don't pick up any uncommitted changes, the first step is t
 This is accomplished by publishing the docker image, instantiating a VM using that container, and using the resulting deployment to validate sample notebooks.
 
     cd $REPO_DIR/sources/docker/ipython
-    ./publish.sh tag
+    ./publish.sh <tag>
 
 Pick a tag such as YYYYMMDD for a daily build or something like YYYYMMDD_userid for a private build.
 
@@ -38,6 +38,6 @@ Finally deploy a VM with the container that was just published, and validate eve
 
     cd $REPO_DIR/deploy/ipython
     gcloud config set project data-studio-team
-    ./vm.sh vm_name n1-standard-1 tag
+    ./vm.sh vm_name n1-standard-1 <tag>
 
 This will deploy a VM, and then create an SSH session and SSH tunnel so you can work with the container at http://localhost:8092.
