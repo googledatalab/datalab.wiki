@@ -16,7 +16,7 @@ Once you've cloned the repository locally, you'll need to setup your environment
 * NodeJs [NodeJS](http://nodejs.org/) 0.10.x and JavaScript build tools (TypeScript 1.0)
 * Java - Java 1.7
 * SDKs - [gcloud](https://cloud.google.com/sdk/)
-* [Docker](https://www.docker.com/)
+* [Docker](https://www.docker.com/) (via [Boot2Docker](http://boot2docker.io/) on mac)
 
 ## Python Environment
 On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a python distribution ... like the [miniconda](http://conda.pydata.org/miniconda.html). This allows easy setup of python and required dependencies. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
@@ -46,7 +46,7 @@ Make sure pkg-config is available by adding Homebrew's binary path to your path
 
 ## Google Cloud SDK
 
-Additionally you'll need the Google Cloud SDK locally installed and configured.
+Additionally you'll need the [Google Cloud SDK](https://cloud.google.com/sdk/) locally installed and configured.
 
     # Setup gcloud (once usually suffices, unless you need to change projects)
     gcloud auth login
