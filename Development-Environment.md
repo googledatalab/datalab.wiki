@@ -11,11 +11,10 @@ Once you've cloned the repository locally, you'll need to setup your environment
 
 # Dependencies
 
-* Python 2.7.x
-* IPython 2.4.1 and associated dependencies, along with various python packages
-* NodeJs [NodeJS](http://nodejs.org/) 0.10.x and JavaScript build tools (TypeScript 1.0)
-* Java - Java 1.7
-* SDKs - [gcloud](https://cloud.google.com/sdk/)
+* Python 2.7.x (see below)
+* IPython 2.4.1 and associated dependencies, along with various python packages (see below)
+* [Node.js](http://nodejs.org/) 0.10.x and JavaScript build tools (TypeScript 1.0)
+* Google Cloud SDK - [gcloud](https://cloud.google.com/sdk/)
 * [Docker](https://www.docker.com/) (via [Boot2Docker](http://boot2docker.io/) on mac)
 
 ## Python Environment
@@ -34,7 +33,6 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
     export PATH=~/miniconda/bin:$PATH
 
 ## ZMQ
-
 You'll also need ZMQ. First, install Homebrew (http://brew.sh/). Then install zeromq library and pkg-config
 
     brew install zeromq
