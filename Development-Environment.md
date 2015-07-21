@@ -55,17 +55,3 @@ Additionally you'll need the [Google Cloud SDK](https://cloud.google.com/sdk/) l
 
     # Start local emulation of metadata service
     node ./tools/metadata/server.js
-
-# Running IPython quickly
-IPython notebooks can be used to work against BigQuery APIs provided by DataLab.
-
-    # Run ipython with (transient) in-memory notebooks
-    ipym.sh
-
-    # Run ipython with notebooks in a cloud storage bucket
-    ipyc.sh
-
-    # Run ipython with notebooks in a local directory
-    ipy.sh <path to local notebooks dir>
-
-Check out the sample notebooks in the sample directory to get started.
