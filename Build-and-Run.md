@@ -1,6 +1,4 @@
-This page outlines the steps to build the sources and run DataLab locally.
-
-As a starting point, make sure you have a fully [initialized environment](Development-Environment).
+This page outlines the steps to build the sources and run DataLab locally. As a starting point, make sure you have a fully [initialized environment](Development-Environment).
 
 # Building
 
