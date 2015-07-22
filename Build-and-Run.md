@@ -10,32 +10,25 @@ The first step is to build the individual components in the `sources` directory.
 
 This should produce build outputs into the `build` directory at the root of the repository.
 
-## Building the Containers
-The next step is to package those build outputs into a docker container. There are multiple docker containers making up DataLab. This section here pertains to the datalab-main container which includes generated build outputs, and derives from datalab-base which includes all dependencies.
+## Building the Container
+The next step is to package those build outputs into a docker container. As an attempt to optimize the build process, first pull the last known good build of the previously deployed container.
 
-    cd containers/datalab
+    cd $REPO_DIR/containers/datalab
+    sudo docker pull gcr.io/cloud_datalab/datalab:latest
     ./build.sh
-
-This will pull the base container from Google Container Registry (specifically the last known good build), and add additional layers.
-
-Additionally, it just built a locally runnable dev container. Building for release to the cloud requires additional command-line flag to ./build.sh covered in the [release page](Releasing-a-Build).
 
 # Running
 You can run the docker container locally.
 
-    cd containers/datalab
-    ./run.sh
+    cd $REPO_DIR/containers/datalab
+    ./run.sh [shell]
 
-Optionally you can simply start the container and be placed onto the command prompt inside, rather than have the container automatically start DataLab.
-
-    ./run.sh shell
-
-From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
+The optional `shell` flag causes the container to start, but stop at the command prompt inside the container, i.e. not start the DataLab server automatically. From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
 
 # Testing
 We only have very little testing of python code, and is a big hole (that needs addressing).
 
-    cd sources
+    cd $REPO_DIR/sources
     ./test.sh
 
 Testing DataLab itself requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
