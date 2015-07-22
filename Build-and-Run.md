@@ -24,16 +24,18 @@ This will pull the base container from Google Container Registry (specifically t
 
 * base (in containers/base) - this builds the datalab-base container and includes the base OS, python, python packages, node.js and google cloud sdk. This doesn't change often, and you'll rarely need to build it. You'll need to build it only when updating python or other dependencies.
 
-    # Build and deploy using your user name as a tag
+Build and deploy using your user name as a tag
+
     cd containers/base
     ./build.sh
     ./deploy.sh
 
-    # update datalab
+Update the datalab container to use your new base container
+
     cd ../containers/datalab
-    # edit Dockerfile.in to use your previously deployed base image
+    edit Dockerfile.in to change FROM declaration appropriately
     ./build.sh
 
-If you do build, you'll need to make changes to the datalab-main container to temporarily use a different base - the one you deploy with a tag other than latest, verify, then switch back to latest!
+Validate, then release the datalab-base container (i.e. deploy with latest tag), and switch the datalab-main container back to using the latest base, and re-build.
 
 
