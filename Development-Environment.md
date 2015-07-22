@@ -1,55 +1,75 @@
-This page outlines setting up a working development environment for working with the DataLab repository.
-
-# Environment Setup
-Once you've cloned the repository locally, you'll need to setup your environment to include the tools and packages required to build and run the various components.
-
-    # Run once to setup tools
-    ./tools/initonce.sh
-
-    # Run once per command prompt to setup environment vars etc.
-    source ./tools/initenv.sh
+This page outlines the steps to creating a working development environment for working with the DataLab repository.
 
 # Dependencies
+This is a list of thing you'll need to setup ... more details on each further below.
+* Python 2.7.x, various python libraries for data analysis and datalab dependencies, and IPython 2.4.x (but soon 3.2.x)
+* Node.js 0.12.x (the frontend web server is built in node.js) and supporting tools.
+* Google Cloud SDK for all things Google Cloud Platform related.
+* Docker for creating and running the datalab container.
 
-* Python 2.7.x (see below)
-* IPython 2.4.1 and associated dependencies, along with various python packages (see below)
-* [Node.js](http://nodejs.org/) 0.10.x and JavaScript build tools (TypeScript 1.0)
-* Google Cloud SDK - [gcloud](https://cloud.google.com/sdk/)
-* [Docker](https://www.docker.com/) (via [Boot2Docker](http://boot2docker.io/) on mac)
-
-## Python Environment
+## Python
 On the mac, the easiest way to perhaps get IPython and associated dependencies is to use a python distribution ... like the [miniconda](http://conda.pydata.org/miniconda.html). This allows easy setup of python and required dependencies. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
 
-    # On Mac
-    wget -O ~/miniconda.sh http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
-    chmod +x ~/miniconda.sh && ~/miniconda.sh
-    ~/miniconda/bin/conda update -all -y
-    ~/miniconda/bin/conda install -y \
+    # Mac
+    mkdir ~/tools
+    wget -O ~/tools/miniconda.sh http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
+    chmod +x ~/tools/miniconda.sh && ~/tools/miniconda.sh
+    ~/tools/miniconda/bin/conda update -all -y
+    ~/tools/miniconda/bin/conda install -y \
         pip ipython=2.4.1 jinja2 pyzmq tornado \
         matplotlib seaborn numpy pandas scipy scikit-learn \
         requests mock
+    ~/tools/miniconda/bin/pip install httplib2 oauth2client
 
-    # Add this to your ~/.bashrc
-    export PATH=~/miniconda/bin:$PATH
+    # add to ~/.bashrc
+    export PATH=~/tools/miniconda/bin:$PATH
 
-## ZMQ
-You'll also need ZMQ. First, install Homebrew (http://brew.sh/). Then install zeromq library and pkg-config
+    # Linux
+    Use https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh instead
 
-    brew install zeromq
+## Node.js
+First install node.js. This installs the node and npm.
 
-Make sure pkg-config is available by adding Homebrew's binary path to your path
+   # Mac
+   mkdir -p ~/tools/node
+   wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz -O node.tar.gz
+   tar xzf node.tar.gz -C ~/tools/node --strip-components=1
+   rm node.tar.gz
 
-    export PATH=$PATH:/usr/local/bin
-    # verify pkg-config is on the path via `which pkg-config`
+   # add to ~/.bashrc
+   export PATH=~/tools/node/bin:$PATH
+
+   # Linux
+   sudo apt-get install nodejs-legacy npm
+
+Next install the TypeScript compiler (which compiles typescript into javascript):
+
+   sudo npm install -g typescript
 
 ## Google Cloud SDK
+Additionally you'll need the Google Cloud SDK locally installed and configured.
 
-Additionally you'll need the [Google Cloud SDK](https://cloud.google.com/sdk/) locally installed and configured.
+    # Install gcloud - [more info](https://cloud.google.com/sdk/)
+    curl https://sdk.cloud.google.com | bash
 
     # Setup gcloud (once usually suffices, unless you need to change projects)
     gcloud auth login
     gcloud config set project <your cloud project>
     gcloud config set compute/zone <zone name - eg. us-central1-a>
 
-    # Start local emulation of metadata service
-    node ./tools/metadata/server.js
+## Docker
+Finally, you'll want to setup docker to build and run the docker container.
+
+On the mac, use [boot2docker](http://boot2docker.io/). You will likely need to setup the virtualbox networking configuration to map host ports 22 and 8081 [TODO: validate + screenshots?]. More info on [docker installation on mac](https://docs.docker.com/installation/mac/).
+
+    boot2docker up
+    # follow the additional exports it suggests
+    # TODO: Look into whether those exports can be added to initenv.sh.
+
+For linux, search "docker" internally, and follow the instructions on the first doc link.
+
+# Environment Setup
+Once you've cloned the repository locally, you'll need to setup your environment (in each terminal/prompt you use) with DataLab specific environment variables.
+
+    cd <root of your repository clone>
+    source ./tools/initenv.sh
