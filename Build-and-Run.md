@@ -33,3 +33,11 @@ Optionally you can simply start the container and be placed onto the command pro
     ./run.sh shell
 
 From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
+
+# Testing
+We only have very little testing of python code, and is a big hole (that needs addressing).
+
+    cd sources
+    ./test.sh
+
+Testing DataLab itself requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
