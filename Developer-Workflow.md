@@ -11,6 +11,7 @@ If you need an intro or refresher on git, some content to check out:
 * [Simple Getting Started Guide](http://rogerdudler.github.io/git-guide/)
 * [Git Crash Course](http://www.slideshare.net/phpguru/git-101-31908275)
 * [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+* [Git Reference](http://gitref.org/)
 
 ## Repository principles
 * Master is assumed to always be stable and deployable. Work should be completed in branches or forks.
