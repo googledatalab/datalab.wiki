@@ -8,14 +8,14 @@ In order to ensure we don't pick up any uncommitted changes, the first step is t
     source tools/initenv.sh
 
 # Step 2 - Creating a Build
-In this step, the sources are built, a new docker container is built, and published using the user name as the tag, specifically `gcr.io/cloud_datalab/datalab:$USER`. This allows using the tagged image to validate, before promoting it to be the latest.
+In this step, the sources are built, a new docker container is built, and staged in the container registry using the user name as the tag, specifically `gcr.io/cloud_datalab/datalab:$USER`. This allows using the tagged image to validate it, before promoting it to be the latest.
 
     cd $REPO_DIR/sources
     ./build.sh
 
     cd $REPO_DIR/containers/datalab
     ./build.sh
-    ./deploy.sh [feature]
+    ./stage.sh [feature]
 
 If the `feature` flag is specified when deploying, the tag includes both user name and feature name, specifically, `gcr.io/cloud_datalab/datalab:$USER_feature`. This allows multiple tagged images per user, one per feature.
 
@@ -36,7 +36,7 @@ Deploy the docker container via the deployer application.
 Use the app to sign in, pick a cloud project to deploy, and then deploy. This will create an AppEngine application module named "datalab" using the specified container. By default the version of the deployed AppEngine module is "main", but that can be changed by specifying a name querystring parameter when using the deployer application.
 
 # Step 4 - Promoting the Build to Latest
-This step builds the same docker container as before (reusing the already created layers) and then pushes the resulting image tagged as `gcr.io/cloud_datalab/datalab:latest`.
+This step builds the same docker container as before (reusing the already created layers) and then releases the resulting image tagged as `gcr.io/cloud_datalab/datalab:latest`.
 
     cd $REPO_DIR/containers/datalab
     ./release.sh
