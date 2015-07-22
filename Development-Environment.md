@@ -68,6 +68,8 @@ On the mac, use [boot2docker](http://boot2docker.io/). You will likely need to s
 
 For linux, search "docker" internally, and follow the instructions on the first doc link.
 
+Some intro material on docker: [intro](https://docs.docker.com/mac/started/) and some more [here](http://stackengine.com/docker-101-01-docker-development-environments/).
+
 # Environment Setup
 Once you've cloned the repository locally, you'll need to setup your environment (in each terminal/prompt you use) with DataLab specific environment variables (eg. `REPO_DIR`).
 
