@@ -8,6 +8,7 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 
 # Resources
 * [Development Environment](Development-Environment)
+* [Building and Running](Build-and-Run)
 * [Developer Workflow](Developer-Workflow)
 * [Releasing a Build](Releasing-a-Build)
-* [Running the DataLab Server](Running-DataLab-Server)
+
