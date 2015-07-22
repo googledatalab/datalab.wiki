@@ -6,38 +6,23 @@ In order to ensure we don't pick up any uncommitted changes, the first step is t
     git clone https://github.com/GoogleCloudPlatform/datalab.git release
     cd release
     source tools/initenv.sh
+    export BUILD_VERSION=MMDDYYYY
 
 # Step 2 - Creating a Build
 
     cd $REPO_DIR/sources
     ./build.sh
 
-    cd $REPO_DIR/sources/docker/ipython
-    ./build.sh latest
+    cd $REPO_DIR/containers/base
+    ./build.sh
+    ./release.sh
+
+    cd $REPO_DIR/containers/datalab
+    ./build.sh cloud
+    ./deploy.sh
 
 # Step 3 - Tests
+TODO - how to deploy to appengine and validate
 
-## Unit Tests
-    cd $REPO_DIR/sources
-    ./test.sh
-
-## Functional Tests
-This is accomplished by publishing the docker image, instantiating a VM using that container, and using the resulting deployment to validate sample notebooks.
-
-    cd $REPO_DIR/sources/docker/ipython
-    ./publish.sh <tag>
-
-Pick a tag such as YYYYMMDD for a daily build or something like YYYYMMDD_userid for a private build.
-
-If there are content changes (eg. to sample notebooks), publish those as well (note - these aren't versioned yet):
-
-    cd $REPO_DIR/content
-    ./publish.sh
-
-Finally deploy a VM with the container that was just published, and validate everything works (manually, right now):
-
-    cd $REPO_DIR/deploy/ipython
-    gcloud config set project data-studio-team
-    ./vm.sh vm_name n1-standard-1 <tag>
-
-This will deploy a VM, and then create an SSH session and SSH tunnel so you can work with the container at http://localhost:8092.
+# Step 4 - Promoting to Latest
+TODO - how to tag appropriately
