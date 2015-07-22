@@ -13,29 +13,23 @@ The first step is to build the individual components in the `sources` directory.
 This should produce build outputs into the `build` directory at the root of the repository.
 
 ## Building the Containers
-The next step is to package those build outputs into a docker container. There are multiple docker containers making up DataLab.
-
-* datalab (in containers/datalab) - this builds the derived datalab-main container and includes generated build outputs.
+The next step is to package those build outputs into a docker container. There are multiple docker containers making up DataLab. This section here pertains to the datalab-main container which includes generated build outputs, and derives from datalab-base which includes all dependencies.
 
     cd containers/datalab
     ./build.sh
 
 This will pull the base container from Google Container Registry (specifically the last known good build), and add additional layers.
 
-* base (in containers/base) - this builds the datalab-base container and includes the base OS, python, python packages, node.js and google cloud sdk. This doesn't change often, and you'll rarely need to build it. You'll need to build it only when updating python or other dependencies.
+Additionally, it just built a locally runnable dev container. Building for release to the cloud requires additional command-line flag to ./build.sh covered in the [release page](Releasing-a-Build).
 
-Build and deploy using your user name as a tag
+# Running
+You can run the docker container locally.
 
-    cd containers/base
-    ./build.sh
-    ./deploy.sh
+    cd containers/datalab
+    ./run.sh
 
-Update the datalab container to use your new base container
+Optionally you can simply start the container and be placed onto the command prompt inside, rather than have the container automatically start DataLab.
 
-    cd ../containers/datalab
-    edit Dockerfile.in to change FROM declaration appropriately
-    ./build.sh
+    ./run.sh shell
 
-Validate, then release the datalab-base container (i.e. deploy with latest tag), and switch the datalab-main container back to using the latest base, and re-build.
-
-
+From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
