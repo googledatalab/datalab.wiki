@@ -6,6 +6,12 @@ TODO - Description + Links
 # Recommended Git Flow
 All DataLab contributions are made via GitHub pull requests. Contributors are expected to adopt the rebase-and-squash based GitHub Flow, so that the repository maintains a clean history, while allowing you to work in parallel and make use of the GitHub features for code review.
 
+## Git Basics
+If you need an intro or refresher on git, some content to check out:
+* [Simple Getting Started Guide](http://rogerdudler.github.io/git-guide/)
+* [Git Crash Course](http://www.slideshare.net/phpguru/git-101-31908275)
+* [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+
 ## Repository principles
 * Master is assumed to always be stable and deployable. Work should be completed in branches or forks.
 * Pull requests should always be submitted against the master branch.
