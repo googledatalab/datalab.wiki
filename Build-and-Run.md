@@ -23,6 +23,8 @@ You can run the docker container locally.
     cd $REPO_DIR/containers/datalab
     ./run.sh [shell]
 
+Then connect to http://127.0.0.1:8081/ from your browser.
+
 The optional `shell` flag causes the container to start, but stop at the command prompt inside the container, i.e. not start the DataLab server automatically. From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
 
 # Testing
@@ -32,3 +34,7 @@ We only have very little testing of python code, and is a big hole (that needs a
     ./test.sh
 
 Testing DataLab itself requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
+
+# Troubleshooting
+
+* If you get 'connection refused' when connecting to http://127.0.0.1:8081/ on a Mac, make sure you have the necessary port forwarding rule in your VirtualBox settings for boot2docker-vm. Go to Applications - VirtualBox, select the boo2docker-vm, click Settings - Network - Port Forwarding, and make sure you have a rule to forward TCP port 8081 on Host IP 127.0.0.1 to guest port 8081.
