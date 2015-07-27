@@ -1,13 +1,10 @@
 Welcome to the wiki for the DataLab repository. This wiki provides information about the project, and working within its repository. 
 
-# Milestones
-* [Q3 2014](Milestone-Q3-2014)
-* [Q1 2015](Milestone-Q1-2015)
-* [Q2 2015](Milestone-Q2-2015)
-
 # Resources
 * [Development Environment](Development-Environment)
 * [Building and Running](Build-and-Run)
 * [Developer Workflow](Developer-Workflow)
 * [Releasing a Build](Releasing-a-Build)
 
+# Milestones
+* [Q3 2015](Milestone-Q3-2015) - v1 beta
