@@ -40,7 +40,7 @@ Testing DataLab itself requires running and manually testing the product... spec
 * If you get 'connection refused' when connecting to http://127.0.0.1:8081/ on a Mac, make sure you have the necessary port forwarding rule in your VirtualBox settings for boot2docker-vm. Go to Applications - VirtualBox, select the boo2docker-vm, click Settings - Network - Port Forwarding, and make sure you have a rule to forward TCP port 8081 on Host IP 127.0.0.1 to guest port 8081. You may need to logout/login for the changes to take full effect.
 
 * If a timeout occurs when pulling an image in the build process, run:
-    boot2docker stop
-    boot2docker delete
-    boot2docker init
-    boot2docker up
+    `boot2docker stop`
+    `boot2docker delete`
+    `boot2docker init`
+    `boot2docker up`
