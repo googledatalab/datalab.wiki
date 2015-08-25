@@ -41,7 +41,7 @@ Testing DataLab itself requires running and manually testing the product... spec
 
 * If a timeout occurs when pulling an image in the build process, run:
     
-    boot2docker stop
-    boot2docker delete
-    boot2docker init
-    boot2docker up
+        boot2docker stop
+        boot2docker delete
+        boot2docker init
+        boot2docker up
