@@ -39,8 +39,14 @@ The assumption here is you have locally cloned the repository. The following are
     git commit -m "Short descriptive text"
     ...
 
+    # Keep pushing your changes to origin, so they're generally visible
+    git push -u origin <branch name>
+
     # Stay in sync with master, and push to your branch/fork
     # often as you progress.
+    # First get all of your changes down to a single commit (if
+    # it makes sense to treat all individual commits as atomic)
+    git rebase -i origin/master
     git checkout master
     git pull --rebase
     git checkout <branch name>
