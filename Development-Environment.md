@@ -75,3 +75,7 @@ Once you've cloned the repository locally, you'll need to setup your environment
 
     # linux
     source ./tools/initenv.sh
+
+# Next Steps
+
+You should now be set to [build and run](Build-and-Run) DataLab in your development environment. Also, be sure to checkout the page on [developer workflow](Developer-Workflow) for how we manage the development process.
