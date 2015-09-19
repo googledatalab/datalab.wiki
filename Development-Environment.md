@@ -12,10 +12,12 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
 
     # Mac
     mkdir ~/tools
-    wget -O ~/tools/miniconda.sh http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
+    wget -O ~/tools/miniconda.sh \
+        http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
     chmod +x ~/tools/miniconda.sh && ~/tools/miniconda.sh
     ~/tools/miniconda/bin/conda update -all -y
-    ~/tools/miniconda/bin/conda install -y pip ipython=2.4.1 jinja2 pyzmq tornado requests mock
+    ~/tools/miniconda/bin/conda install -y \
+        pip ipython=2.4.1 jinja2 pyzmq tornado requests mock
     ~/tools/miniconda/bin/pip install httplib2 oauth2client
 
     # add to ~/.bashrc
@@ -27,17 +29,17 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
 ## Node.js
 First install node.js. This installs the node and npm.
 
-   mkdir -p ~/tools/node
-   wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz -O node.tar.gz
-   tar xzf node.tar.gz -C ~/tools/node --strip-components=1
-   rm node.tar.gz
+    mkdir -p ~/tools/node
+    wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz -O node.tar.gz
+    tar xzf node.tar.gz -C ~/tools/node --strip-components=1
+    rm node.tar.gz
 
-   # add to ~/.bashrc
-   export PATH=~/tools/node/bin:$PATH
+    # add to ~/.bashrc
+    export PATH=~/tools/node/bin:$PATH
 
 Next install the TypeScript compiler (which compiles typescript into javascript):
 
-   sudo npm install -g typescript
+    sudo npm install -g typescript
 
 ## Google Cloud SDK
 Additionally you'll need the Google Cloud SDK locally installed and configured.
