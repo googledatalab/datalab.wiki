@@ -1,4 +1,7 @@
-Welcome to the wiki for the DataLab repository. This wiki provides information about the project, and working within its repository. 
+Welcome to the wiki for the DataLab repository. This wiki provides information about the project, and working within its repository.
+
+# Using DataLab
+* [Getting Started](Getting-Started)
 
 # Resources
 * [Development Environment](Development-Environment)
