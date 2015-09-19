@@ -15,10 +15,7 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
     wget -O ~/tools/miniconda.sh http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
     chmod +x ~/tools/miniconda.sh && ~/tools/miniconda.sh
     ~/tools/miniconda/bin/conda update -all -y
-    ~/tools/miniconda/bin/conda install -y \
-        pip ipython=2.4.1 jinja2 pyzmq tornado \
-        matplotlib seaborn numpy pandas scipy scikit-learn \
-        requests mock
+    ~/tools/miniconda/bin/conda install -y pip ipython=2.4.1 jinja2 pyzmq tornado requests mock
     ~/tools/miniconda/bin/pip install httplib2 oauth2client
 
     # add to ~/.bashrc
@@ -30,7 +27,6 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
 ## Node.js
 First install node.js. This installs the node and npm.
 
-   # Mac
    mkdir -p ~/tools/node
    wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz -O node.tar.gz
    tar xzf node.tar.gz -C ~/tools/node --strip-components=1
@@ -38,9 +34,6 @@ First install node.js. This installs the node and npm.
 
    # add to ~/.bashrc
    export PATH=~/tools/node/bin:$PATH
-
-   # Linux
-   sudo apt-get install nodejs-legacy npm
 
 Next install the TypeScript compiler (which compiles typescript into javascript):
 
@@ -74,4 +67,9 @@ Some intro material on docker: [intro](https://docs.docker.com/mac/started/) and
 Once you've cloned the repository locally, you'll need to setup your environment (in each terminal/prompt you use) with DataLab specific environment variables (eg. `REPO_DIR`).
 
     cd <root of your repository clone>
+
+    # mac
+    source ./tools/initenv.sh docker
+
+    # linux
     source ./tools/initenv.sh
