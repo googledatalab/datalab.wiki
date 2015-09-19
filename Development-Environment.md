@@ -70,7 +70,7 @@ Once you've cloned the repository locally, you'll need to setup your environment
 
     cd <root of your repository clone>
 
-    # mac
+    # mac (with boot2docker)
     source ./tools/initenv.sh docker
 
     # linux
