@@ -2,6 +2,7 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 
 # Using DataLab
 * [Getting Started](Getting-Started)
+* [Contributing](Contributing)
 
 # Resources
 * [Roadmap](Roadmap)
