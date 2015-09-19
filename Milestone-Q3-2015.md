@@ -8,4 +8,5 @@ The goal for this milestone is to deliver a beta. The beta focuses on working wi
 
 ## Other
 * Deployment as AppEngine application
+* Source control integration
 * UX polish
