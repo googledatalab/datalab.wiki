@@ -4,6 +4,7 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 * [Getting Started](Getting-Started)
 
 # Resources
+* [Roadmap](Roadmap)
 * [Development Environment](Development-Environment)
 * [Building and Running](Build-and-Run)
 * [Developer Workflow](Developer-Workflow)
