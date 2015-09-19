@@ -1,8 +1,5 @@
 Thanks for contributing to the DataLab project.
 
-# Contributor License Agreement
-TODO - Description + Links
-
 # Recommended Git Flow
 All DataLab contributions are made via GitHub pull requests. Contributors are expected to adopt the rebase-and-squash based GitHub Flow, so that the repository maintains a clean history, while allowing you to work in parallel and make use of the GitHub features for code review.
 
