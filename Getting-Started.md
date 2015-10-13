@@ -21,3 +21,4 @@ You will also need [docker](http://docker.io) configured and running locally. If
     docker run -i -t datalab -p 8081:8081 -v local_directory:/content
 
 Open your browser to http://localhost:8081
+You may need to open the boot2docker vm settings to map the 8081 host port to the vm port.
