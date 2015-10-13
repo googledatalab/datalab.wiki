@@ -3,7 +3,10 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 # Using DataLab
 * [Getting Started](Getting-Started)
 * [Release Announcements](Release-Info)
-* [Contributing](Contributing)
+
+# Contributing to DataLab
+* [About Contributing](Contributing)
+* [Ideas for Contributing](Contribution-Ideas)
 
 # Resources
 * [Roadmap](Roadmap)
