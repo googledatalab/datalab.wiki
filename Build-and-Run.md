@@ -28,12 +28,13 @@ Then connect to http://127.0.0.1:8081/ from your browser.
 The optional `shell` flag causes the container to start, but stop at the command prompt inside the container, i.e. not start the DataLab server automatically. From within the shell, you can inspect the docker container content, manually start/stop DataLab without killing the running the container instance. This allows making tactical changes within the built container and re-running.
 
 # Testing
-We only have very little testing of python code, and is a big hole (that needs addressing).
+
+To run the unit tests:
 
     cd $REPO_DIR/sources
     ./test.sh
 
-Testing DataLab itself requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
+Running the unit tests does not actually access BigQuery, GCS, etc, and so these are fairly superficial. Functional testing DataLab at this stage requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
 
 # Troubleshooting
 
