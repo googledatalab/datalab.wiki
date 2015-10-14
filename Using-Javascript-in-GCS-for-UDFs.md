@@ -1,3 +1,5 @@
+(Issue #642)
+
 We need to decide on the syntax for this.
 
 For the Python code for a UDF, it seems we want three ways of constructing a UDF:
