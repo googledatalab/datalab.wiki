@@ -31,7 +31,7 @@ BQ recently added support for querying/joining tables stored in GCS. These are s
       }
     },
 
-This issue is to start the discussion on how to support these.
+Issue #644 is to track supporting these.
 
 The schema part should be straightforward as it looks compatible with existing Schema class.
 
