@@ -21,3 +21,4 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 # Designs
 * [User Authentication](User-Authentication)
 * [Federated (External) Tables](Federated-(External)-Tables)
+* [Using Javascript in GCS for UDFs](Using-Javascript-in-GCS-for-UDFs)
