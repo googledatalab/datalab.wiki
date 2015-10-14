@@ -34,7 +34,7 @@ To run the unit tests:
     cd $REPO_DIR/sources
     ./test.sh
 
-Running the unit tests does not actually access BigQuery, GCS, etc, and so these are fairly superficial. Functional testing DataLab at this stage requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
+The unit tests mock out access to BigQuery, GCS, etc, and so these are fairly superficial. Functional testing DataLab at this stage requires running and manually testing the product... specifically opening the sample notebooks and re-running them to ensure things work.
 
 # Troubleshooting
 
