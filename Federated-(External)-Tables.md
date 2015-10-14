@@ -35,7 +35,7 @@ Issue #644 is to track supporting these.
 
 The schema part should be straightforward as it looks compatible with existing Schema class.
 
-Apart from sourceUris and compression, all the remaining fields correspond to arguments in the Table.load method. IIRC at one point we had support for compression too; I'm not sure why it is gone (or perhaps it only existed in Table.extract and was overlooked in Table.load). But essentially, these arguments represent a table in GCS and how it should be imported/accessed from BQ.
+Apart from sourceUris and compression, all the remaining fields correspond to arguments in the Table.load method. IIRC at one point we had support for compression too; I'm not sure why it is gone (or perhaps it only existed in Table.extract and was overlooked in Table.load). But essentially, these arguments represent the characteristics of a table in GCS and how it should be imported/accessed from BQ.
 
 We could factor these out into an ExternalTable class (or FederatedTable, or GCSTable), and change Table.load to ExternalTable.import(tablename) (although we could keep Table.load for backcompat). We could also have ExternalTable.create(tablename) (or Externaltable.manifest?) which does not do the import but creates the necessary representation in BQ to use this as a federated data source.
 
