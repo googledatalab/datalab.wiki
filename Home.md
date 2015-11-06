@@ -14,6 +14,7 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 * [Building and Running](Build-and-Run)
 * [Developer Workflow](Developer-Workflow)
 * [Releasing a Build](Releasing-a-Build)
+* [http://googlecloudplatform.github.io/datalab/](Python API documentation)
 
 # Milestones
 * [Q3 2015](Milestone-Q3-2015) - v1 beta
