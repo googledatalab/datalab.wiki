@@ -9,4 +9,9 @@
 
 ## Q4 2015
 
+- Download as HTML will preserve working charts and first page of tables
+- Better support for UDFs with samples
+- Support for federated data sources (querying tables in GCS)
+- Making a copy of notebooks in tutorials and samples will make the copy in the root so as not to pollute the samples/tutorials area
+- Bug fixes
 - More to come...
