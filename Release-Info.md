@@ -7,10 +7,10 @@ New features:
 
 Updated Sample Notebooks:
 - New sample notebooks have been added and existing ones have been updated.
-- Instructions to update your copy of samples are outlined in datalab/readme.ipynb, but in short: Please open the readme notebook, run it, and then commit the resulting changes to your repository.
+- Instructions to update your copy of samples are outlined in datalab/readme.ipynb, but in short: **Please open the readme notebook, run it, and then commit the resulting changes to your repository**.
 
 Bug fixes: 
-- Security fix to prevent users with “viewer” permission from accessing Datalab. Users will need to launch Datalab via https://datalab.cloud.google.com to access their Datalab instance at least once after updating.
+- Security fix to prevent users with “viewer” permission from accessing Datalab. Cloud project members within the 'Viewer' group are no longer authorized. Only 'Editors' and 'Owners' are. All users will need to launch Datalab via https://datalab.cloud.google.com to access their Datalab instance at least once after updating, so their role can be validated.
 - Issues related to lost data due to notebook sync issues have been addressed 
 Commits that sometimes were attributed to an unknown user are now properly attributed to the signed in user.
 - Notebooks saved as html will now show charts (charts may not be visible on github due to an underlying Google Charts issue)
