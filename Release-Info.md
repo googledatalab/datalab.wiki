@@ -1,6 +1,4 @@
-# What's new
-
-11/25/2015 - v0.5.20151125 - Update for beta
+### 11/25/2015 - v0.5.20151125 - Beta update #1
 
 New features: 
 
@@ -37,6 +35,6 @@ Table.load(source, mode='create', source_format='csv', csv_options=options,
            ignore_unknown_values=False, max_bad_records=0)
 ```
 
-10/12/2015 - v0.5.20151012
+### 10/12/2015 - v0.5.20151012 - Beta
 - First public release of Cloud Datalab (beta)
 - Main features: Support for using SQL with BigQuery and Python for interactive data exploration, visualization and analysis.
