@@ -65,6 +65,13 @@ For linux, search "docker" internally, and follow the instructions on the first 
 
 Some intro material on docker: [intro](https://docs.docker.com/mac/started/) and some more [here](http://stackengine.com/docker-101-01-docker-development-environments/).
 
+To set up the port forwarding, use the VirtualBox GUI (under settings/network), or from the command
+line when the VM is not running:
+
+    VBoxManage controlvm default natpf1 rule8081,tcp,,8081,,8081
+
+This assumes your VM is named 'default'.
+
 # Environment Setup
 Once you've cloned the repository locally, you'll need to setup your environment (in each terminal/prompt you use) with DataLab specific environment variables (eg. `REPO_DIR`).
 
