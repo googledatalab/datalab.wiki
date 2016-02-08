@@ -40,3 +40,9 @@ This step builds the same docker container as before (reusing the already create
 
     cd $REPO_DIR/containers/datalab
     ./release.sh
+
+# Step n - Updating Sample Notebooks
+
+    cd $REPO_DIR/content
+    ./publish.sh
+
