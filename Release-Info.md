@@ -1,3 +1,12 @@
+### 11/25/2015 - v0.5.20160208 - Beta update #2
+
+New features: 
+
+- TensorFlow included in Datalab container
+- New sample: Machine Learning with TensorFlow and financial data. Existing deployments are currently not autmatically updated but you can copy the sample from https://github.com/GoogleCloudPlatform/datalab/tree/master/content/datalab/samples
+- Simple controls for charts 
+- Schema inference for nested tables
+
 ### 11/25/2015 - v0.5.20151125 - Beta update #1
 
 New features: 
