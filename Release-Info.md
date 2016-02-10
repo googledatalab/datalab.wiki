@@ -1,4 +1,4 @@
-### 2/9/2016 - v0.5.20160208 - Beta update #2
+### 2/8/2016 - v0.5.20160208 - Beta update #2
 
 New features: 
 
