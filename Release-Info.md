@@ -3,7 +3,7 @@
 New features: 
 
 - TensorFlow included in Datalab container
-- New sample: Machine Learning with TensorFlow and financial data. Existing deployments are currently not autmatically updated but you can copy the sample from https://github.com/GoogleCloudPlatform/datalab/tree/master/content/datalab/samples
+- New sample: Machine Learning with TensorFlow and financial data. Existing deployments are currently _not_ automatically updated but you can copy the sample from https://github.com/GoogleCloudPlatform/datalab/tree/master/content/datalab/samples
 - Simple controls for charts 
 - Schema inference for nested tables
 
