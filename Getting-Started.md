@@ -6,18 +6,21 @@ The easiest way to use Google Cloud DataLab is on [Google Cloud Platform](https:
 
 ## Using DataLab locally
 
-DataLab is built and packaged as a docker container. You will need Google Cloud SDK setup locally.
+DataLab is built and packaged as a docker container. You will need [docker](http://docker.io) configured and running locally. If you're on Mac or Windows, the easiest way to get docker is via the [Docker Toolbox](https://www.docker.com/products/docker-toolbox). Download and install that, then open the Kitematic app that it installed which will create and start a 'default' VM and start the Docker server.
 
-    # Install gcloud - more info at https://cloud.google.com/sdk/
-    curl https://sdk.cloud.google.com | bash
+Add a port mapping so you can use localhost for Datalab:
 
-    # Setup gcloud (once usually suffices, unless you need to change projects)
-    gcloud auth login
-    gcloud config set project <your cloud project>
+    VBoxManage modifyvm default --natpf1 "datalab,tcp,,8081,,8081"
 
-You will also need [docker](http://docker.io) configured and running locally. If you're on Mac or Windows, the easiest way to get docker is via [boot2docker](http://boot2docker.io/).
+Clone the Datalab repo, build it and run it:
 
-    docker pull gcr.io/cloud_datalab/datalab:latest
-    docker run -i -t datalab -p 8081:8081 -v local_directory:/content
+    git clone https://github.com/GoogleCloudPlatform/datalab.git
+    cd datalab
+    rm -rf build/
+    cd sources/
+    ./build.sh
+    cd ../containers/datalab
+    ./build.sh
+    ./run.sh
 
-Open your browser to http://localhost:8081. You may need to open the boot2docker vm settings to map the 8081 host port to the vm port.
+Then open your browser to http://localhost:8081.
