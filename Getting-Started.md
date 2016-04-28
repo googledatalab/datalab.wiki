@@ -16,6 +16,7 @@ Clone the Datalab repo, build it and run it:
 
     git clone https://github.com/GoogleCloudPlatform/datalab.git
     cd datalab
+    source ./tools/initenv.sh
     rm -rf build/
     cd sources/
     ./build.sh
