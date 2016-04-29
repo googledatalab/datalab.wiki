@@ -98,3 +98,12 @@ You can now connect to http://localhost:8082 on your local machine to start usin
 
 Note on first execution you will (i) have to click through a EULA page and (ii) may have to enable the resource manager API for your project if it is not yet enabled; this is so we can get the project ID for the service account (and enable the new project listing APIs that are used for that).
 
+When you no longer need the GCE instance, you can delete it:
+
+    gcloud compute instances delete $LABEL 
+
+The persistent disk will still have your notebooks and you can create a new compute instance later and reuse the disk. If you want to delete the disk, including your notebooks, use:
+
+    gcloud compute disks delete $DISKNAME
+
+You can create periodic snapshots of the disk for backup purposes. See [here](https://cloud.google.com/compute/docs/disks/create-snapshots) for more info about how to do that.
