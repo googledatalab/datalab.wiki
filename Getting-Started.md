@@ -63,7 +63,7 @@ You can then use the YAML file to create a running compute instance on GCE:
 
     LABEL=my-datalab  # pick a name here
     ZONE=us-central1-a  # pick a zone here
-    MACHINE_TYPE=f1-micro  # pick a machine type here
+    MACHINE_TYPE=n1-highmem-2  # pick a machine type here; we recommend decent memory but not many cores
 
     gcloud compute instances create $LABEL --image container-vm --metadata-from-file google-container-manifest=containers.yaml --zone $ZONE --machine-type $MACHINE_TPE --scopes cloud-platform
 
