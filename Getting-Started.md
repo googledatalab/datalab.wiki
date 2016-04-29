@@ -38,7 +38,22 @@ Replace 'myproject' with an appropriate ID for your use.
 
 ## Using Datalab on GCE
 
-First, build the container and push it to a container registry (see the previous section for building, and look at the stage.sh script instead of the run.sh script for an example of how to push the container). Then create a containers.yaml file. In the example below, replace IMAGE with the path to the container on GCR, Docker Hub or wherever you publish your container.
+First, build the container and push it to a container registry (see the previous section for building, and look at the stage.sh script instead of the run.sh script for an example of how to push the container). 
+
+Make sure to set the project to the one you want to use for Datalab:
+
+    PROJECT_ID=my-datalab-project  # Set an appropriate ID here
+    gcloud config set project $PROJECT_ID
+
+You need to create a persistent disk for storing your notebooks. You can do that with:
+
+    ZONE=us-central1-a  # pick a zone here
+    SIZE=500GB  # Choose an appropriate size
+    DISKNAME=my-datalab-disk  # Choose an appropriate name
+
+    gcloud compute disks create --size=$SIZE --zone=$ZONE $DISKNAME
+
+Then create a containers.yaml file. In the example below, replace IMAGE with the path to the container on GCR, Docker Hub or wherever you publish your container, and replace DISKNAME with the disk name from above. 
 
     apiVersion: v1
     kind: Pod
@@ -53,11 +68,14 @@ First, build the container and push it to a container registry (see the previous
           ports:
             - containerPort: 8080
               hostPort: 8080
-
-Make sure to set the project to the one you want to use for Datalab:
-
-    PROJECT_ID=my-datalab-project  # Set an appropriate ID here
-    gcloud config set project $PROJECT_ID
+          volumeMounts:
+            - mountPath: /content
+              name: datalab-volume
+      volumes:
+      - name: datalab-volume
+        gcePersistentDisk:
+          pdName: DISKNAME
+          fsType: ext4
 
 You can then use the YAML file to create a running compute instance on GCE:
 
@@ -79,7 +97,4 @@ in the SSH shell. You should see one or two containers running; once there are t
 You can now connect to http://localhost:8082 on your local machine to start using Datalab.
 
 Note on first execution you will (i) have to click through a EULA page and (ii) may have to enable the resource manager API for your project if it is not yet enabled; this is so we can get the project ID for the service account (and enable the new project listing APIs that are used for that).
-
-**IMPORTANT: Currently notebooks are stored in the container and if you restart the GCE instance they will be lost! These instructions will be updated soon with instructions for using persistent disk images. For now you would have to manually back up your notebooks, by downloading them from the web interface or creating a git repo in the GCE image and pushing them to some remote.**
-
 
