@@ -50,7 +50,7 @@ You can save the above to a text file with a .cmd extension to make a script. Do
 
 Then open your browser to http://localhost:8081.
 
-Note that to use any Google Cloud functionality you will need to set the project ID. You can do this by through the -e argument to `docker run` as shown above, or by calling:
+Note that to use any Google Cloud functionality you will need to set the project ID. You can do this through the -e argument to `docker run` as shown above, or by calling:
 
     set_project_id('myproject')
 
