@@ -22,26 +22,37 @@ Clone the Datalab repo, build it and run it:
     ./build.sh
     cd ../containers/datalab
     ./build.sh
-    ./run.sh
+    # Replace the MyProjectID value in the next line with your project ID
+    PROJECT_ID=MyProjectID ./run.sh
 
-Alternatively, you can use a prebuilt version of the container, although you may not get latest changes:
+Alternatively, you can use a prebuilt version of the container, although you may not get the latest changes. On Linux or a Mac, use:
 
     CONTENT=~  # Set this to the place you will keep your notebooks
-    ID=myproject  # Set this to an appropriate project ID.
+    ID='MyProjectID'  # Set this to an appropriate project ID.
 
+    eval $(docker-machine env default)  # This sets the Docker environment variables
     docker run -it -p 8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" gcr.io/cloud-datalab/datalab:local
+
+On Windows in a command shell window (cmd.exe, not PowerShell) use:
+
+    REM Set the Docker environment variables
+    FOR /f "tokens=*" %%i IN ('docker-machine.exe env --shell cmd default') DO %%i
+    SET _home=/c%HOMEPATH:\=/%
+    REM Set the directory below to where you keep your notebooks
+    SET _content=%_home%/Documents
+    REM Replace the MyProjectID in the line below with your project ID
+    SET _id=MyProjectID
+    docker run -it -p 8081:8080 -v "%_content%:/content" -e "PROJECT_ID=%_id%" gcr.io/cloud_datalab/datalab:local
+
+You can save the above to a text file with a .cmd extension to make a script. Don't forget to do the VirtualBox port mapping command above for Windows too; if you don't do this you won't be able to use localhost:8081 but will have to use the dynamic IP allocated by Docker! 
 
 Then open your browser to http://localhost:8081.
 
-Note that to use any Google Cloud functionality you will need to set the project ID. You can do this by calling:
+Note that to use any Google Cloud functionality you will need to set the project ID. You can do this by through the -e argument to `docker run` as shown above, or by calling:
 
     set_project_id('myproject')
 
-within a cell in your notebook, or by setting an environment before running Datalab (in which case the project will be used as the default for all notebooks):
-
-    PROJECT_ID='myproject' ./run.sh
-
-Replace 'myproject' with an appropriate ID for your use.
+within a cell in your notebook.
 
 ## Using Datalab on GCE
 
