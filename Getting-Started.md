@@ -24,6 +24,13 @@ Clone the Datalab repo, build it and run it:
     ./build.sh
     ./run.sh
 
+Alternatively, you can use a prebuilt version of the container, although you may not get latest changes:
+
+    CONTENT=~  # Set this to the place you will keep your notebooks
+    ID=myproject  # Set this to an appropriate project ID.
+
+    docker run -it -p 8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" gcr.io/cloud-datalab/datalab:local
+
 Then open your browser to http://localhost:8081.
 
 Note that to use any Google Cloud functionality you will need to set the project ID. You can do this by calling:
@@ -68,6 +75,9 @@ Then create a containers.yaml file. In the example below, replace IMAGE with the
           ports:
             - containerPort: 8080
               hostPort: 8080
+          env:
+          - name: DATALAB_ENV
+            value: GCE
           volumeMounts:
             - mountPath: /content
               name: datalab-volume
