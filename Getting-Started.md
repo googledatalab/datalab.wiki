@@ -12,7 +12,7 @@ Add a port mapping so you can use localhost for Datalab:
 
     VBoxManage modifyvm default --natpf1 "datalab,tcp,,8081,,8081"
 
-Clone the Datalab repo, build it and run it:
+If you want to build from source (e.g. you want to customize the packages in the container, or want the most up-to-date version), then clone the Datalab repo, build it and run it:
 
     git clone https://github.com/GoogleCloudPlatform/datalab.git
     cd datalab
@@ -24,6 +24,8 @@ Clone the Datalab repo, build it and run it:
     ./build.sh
     # Replace the MyProjectID value in the next line with your project ID
     PROJECT_ID=MyProjectID ./run.sh
+
+Note: if you want to customize the container the place to start is in `containers/datalab/Dockerfile.in`.
 
 Alternatively, you can use a prebuilt version of the container, although you may not get the latest changes. On Linux or a Mac, use:
 
