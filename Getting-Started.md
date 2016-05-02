@@ -2,7 +2,7 @@
 
 ## Using DataLab in Google Cloud
 
-The easiest way to use Google Cloud DataLab is on [Google Cloud Platform](https://cloud.google.com). Head over the [DataLab site](https://datalab.cloud.google.com), and deploy an instance into a Cloud Project, so you can easily work with data in other cloud services such as BigQuery, and deploy your data pipelines for execution on the cloud.
+The easiest way to use Google Cloud DataLab is on [Google Cloud Platform](https://cloud.google.com). Head over the [DataLab site](https://datalab.cloud.google.com), and deploy an instance into a Cloud Project. Note that this way is being deprecated though in favor of using Datalab locally or on your own GCE instance, as described below.
 
 ## Using DataLab locally
 
