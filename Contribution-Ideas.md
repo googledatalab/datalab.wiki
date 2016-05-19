@@ -8,6 +8,4 @@ Here are some ideas to get started.
 
 * **Identify issues** - you can start by identifying and filing issues along with details when you run into them, so we can collectively improve DataLab.
 
-* **Samples, samples, and samples** - we hope to build a gallery of interesting notebooks, that show how you can effectively use Cloud DataLab and Google Cloud Platform to do interesting things with data.
-
-* **Support for more data sources** - whether its Cloud SQL, or Bigtable, or even MongoDB, data exists in a variety of storage platforms. We'd like to see Datalab go beyond BigQuery, esp. with data access via SQL.
+* **Samples, samples, and samples** - we hope to build a gallery of interesting notebooks, that show how you can effectively use Cloud DataLab and Google Cloud Platform to do interesting things with data. Note that our samples are kept in a [different repository](https://github.com/googledatalab/notebooks).
