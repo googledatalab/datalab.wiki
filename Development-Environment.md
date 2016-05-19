@@ -2,7 +2,7 @@ This page outlines the steps to creating a working development environment for w
 
 # Dependencies
 This is a list of thing you'll need to setup ... more details on each further below.
-* Python 2.7.x, various python libraries for data analysis and datalab dependencies, and IPython 2.4.x (but soon 3.2.x)
+* Python 2.7.x, various python libraries for data analysis and datalab dependencies, and IPython 4.2.x
 * Node.js 0.12.x (the frontend web server is built in node.js) and supporting tools.
 * Google Cloud SDK for all things Google Cloud Platform related.
 * Docker for creating and running the datalab container.
@@ -17,7 +17,7 @@ On the mac, the easiest way to perhaps get IPython and associated dependencies i
     chmod +x ~/tools/miniconda.sh && ~/tools/miniconda.sh
     ~/tools/miniconda/bin/conda update -all -y
     ~/tools/miniconda/bin/conda install -y \
-        pip ipython=2.4.1 jinja2 pyzmq tornado requests mock
+        pip ipython=4.2 jinja2 pyzmq tornado requests mock
     ~/tools/miniconda/bin/pip install httplib2 oauth2client
 
     # add to ~/.bashrc
