@@ -9,3 +9,5 @@ Here are some ideas to get started.
 * **Identify issues** - you can start by identifying and filing issues along with details when you run into them, so we can collectively improve DataLab.
 
 * **Samples, samples, and samples** - we hope to build a gallery of interesting notebooks, that show how you can effectively use Cloud DataLab and Google Cloud Platform to do interesting things with data. Note that our samples are kept in a [different repository](https://github.com/googledatalab/notebooks).
+
+* **Python libraries** - we welcome contributions to our [datalab Python package](https://github.com/googledatalab/datalab)
