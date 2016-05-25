@@ -141,3 +141,11 @@ The persistent disk will still have your notebooks and you can create a new comp
     gcloud compute disks delete $DISKNAME
 
 You can create periodic snapshots of the disk for backup purposes. See [here](https://cloud.google.com/compute/docs/disks/create-snapshots) for more info about how to do that.
+
+## Using MathJax
+
+The [MathJax](https://www.mathjax.org/) package is not loaded by default in Datalab, due to its size. If you need to use it, you can load it with:
+
+    %extension mathjax
+
+  
