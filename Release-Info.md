@@ -1,3 +1,13 @@
+### 7/7/2016 - v0.5.20160707 - Beta update #3
+
+New features: 
+
+- TensorFlow updated to version 0.7.1
+- gcloud updated to version 106.0.0
+- Fix for issue [#884](https://github.com/GoogleCloudPlatform/datalab/issues/884), where requests might be routed to the wrong Jupyter server.
+- Fixed an issue where deployments would fail if the project name contained the word "project" ([#858](https://github.com/GoogleCloudPlatform/datalab/pull/858))
+- Fixed another deployment issue when the 'datalab' branch has deleted ([#788](https://github.com/GoogleCloudPlatform/datalab/pull/788))
+
 ### 2/8/2016 - v0.5.20160208 - Beta update #2
 
 New features: 
