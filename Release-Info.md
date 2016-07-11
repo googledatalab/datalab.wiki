@@ -1,3 +1,9 @@
+### 7/11/2016 - v0.5.20160711 - Beta update #4
+
+New features: 
+
+- Fixed an issue where the system could become stuck for a specific user if the file system operations to create the local copy of their workspace failed ([#904](https://github.com/GoogleCloudPlatform/datalab/pull/904)).
+
 ### 7/7/2016 - v0.5.20160707 - Beta update #3
 
 New features: 
