@@ -1,3 +1,9 @@
+### 8/9/2016 - v0.5.20160809 - Beta update #5
+
+New features:
+
+- Greater flexibility and control over how Datalab runs. You can now run it on your own machine, and can (optionally) connect to a backend running on the Google Cloud Platform. You also now have full control over how your notebooks are managed. For more details, see [here](https://cloud.google.com/blog/big-data/2016/08/new-version-of-cloud-datalab-jupyter-meets-tensorflow-cloud-meets-local-deployment)
+
 ### 7/11/2016 - v0.5.20160711 - Beta update #4
 
 New features: 
