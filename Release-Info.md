@@ -10,6 +10,7 @@ New features:
 - Turned on Jupyter's notebook notary feature.
 - Reduced the amount of command line output for the `docker run` command.
 - Assorted CSS fixes to make the UI more consistent.
+- Removed an unnecessary level of nesting from the docs directory.
 
 ### 8/9/2016 - v0.5.20160809 - Beta update #5
 
