@@ -1,3 +1,16 @@
+### 9/27/2016 - v0.5.20160927 - Beta update #6
+
+New features:
+
+- Cleaned up main tool bar with:
+    - An easier to find "Sign In" button.
+    - An indication of the current signed-in account.
+    - The ability to select different themes.
+- Support a web-based OAuth flow for running with a backend in Google Compute Engine.
+- Turned on Jupyter's notebook notary feature.
+- Reduced the amount of command line output for the `docker run` command.
+- Assorted CSS fixes to make the UI more consistent.
+
 ### 8/9/2016 - v0.5.20160809 - Beta update #5
 
 New features:
