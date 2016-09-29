@@ -1,3 +1,9 @@
+### 9/28/2016 - v0.5.20160928 - Beta update #7
+
+New features:
+
+- ML Alpha Functionality
+
 ### 9/27/2016 - v0.5.20160927 - Beta update #6
 
 New features:
