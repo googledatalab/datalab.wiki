@@ -1,3 +1,9 @@
+### 9/29/2016 - v0.5.20160929 - Beta update #8
+
+New features:
+
+- Updated dataflow to version 0.4.2
+
 ### 9/28/2016 - v0.5.20160928 - Beta update #7
 
 New features:
