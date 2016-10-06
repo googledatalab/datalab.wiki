@@ -1,3 +1,12 @@
+Did you get here from the release notification and just want to know how to upgrade?
+
+
+Shutdown Datalab, run the following command, and then restart Datalab:
+
+    docker pull gcr.io/cloud-datalab/datalab:local
+
+Details about what has changed in each release are below.
+
 ### 10/06/2016 - v0.5.20161006 - Beta update #9
 
 New features:
