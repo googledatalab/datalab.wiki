@@ -18,6 +18,3 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 
 # Milestones
 * [Q3 2015](Milestone-Q3-2015) - v1 beta
-
-# Designs
-* [User Authentication](User-Authentication)
