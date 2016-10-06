@@ -1,3 +1,16 @@
+### 10/06/2016 - v0.5.20161006 - Beta update #9
+
+New features:
+
+- Datalab will remember the last directory the user opened and use that as the default the next time it is opened.
+
+Bug fixes:
+
+- [The file name was not being displayed in the header bar](https://github.com/googledatalab/datalab/issues/998)
+- [The link to the new version is hard to read in the dark theme](https://github.com/googledatalab/datalab/issues/1001)
+- [Datalab commands are now registered as both line and cell magic](https://github.com/googledatalab/pydatalab/pull/80)
+- [The new BigQuery types are now supported](https://github.com/googledatalab/pydatalab/pull/68)
+
 ### 9/29/2016 - v0.5.20160929 - Beta update #8
 
 New features:
