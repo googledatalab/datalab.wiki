@@ -7,6 +7,18 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
+### 10/13/2016 - v0.5.20161013 - Beta update #10
+
+Bug fixes:
+
+- [Removed references to keyboard shortcuts that were no longer supported](https://github.com/googledatalab/datalab/pull/1010)
+- [Pagination issue with the output of %%sql cells](https://github.com/googledatalab/datalab/issues/1005)
+- [The command palette was too hard to read in the dark theme](https://github.com/googledatalab/datalab/issues/1013)
+- [Input text was too hard to read in the dark theme](https://github.com/googledatalab/datalab/issues/1008)
+- [Added a link to the API docs](https://github.com/googledatalab/datalab/pull/1017)
+- [There was a bug in the passing around of the 'delimiter' parameter for CSV handling](https://github.com/googledatalab/pydatalab/pull/83)
+- [Performance fix for loading data into a paged table](https://github.com/googledatalab/pydatalab/pull/84)
+
 ### 10/06/2016 - v0.5.20161006 - Beta update #9
 
 New features:
