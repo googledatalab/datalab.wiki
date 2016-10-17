@@ -1,15 +1,5 @@
 This page outlines the steps to build the sources and run DataLab locally. As a starting point, make sure you have a fully [initialized environment](Development-Environment).
 
-# Building
-
-## Building the Sources
-The first step is to build the individual components in the `sources` directory.
-
-     cd sources
-     ./build.sh
-
-This should produce build outputs into the `build` directory at the root of the repository.
-
 ## Building the Container
 The next step is to package those build outputs into a docker container.
 
