@@ -6,24 +6,15 @@ The easiest way to use Google Cloud DataLab is on [Google Cloud Platform](https:
 
 ## Using DataLab locally
 
-DataLab is built and packaged as a docker container. You will need [docker](http://docker.io) configured and running locally. If you're on Mac or Windows, the easiest way to get docker is via the [Docker Toolbox](https://www.docker.com/products/docker-toolbox). Download and install that, then open the Kitematic app that it installed which will create and start a 'default' VM and start the Docker server.
-
-Add a port mapping so you can use localhost for Datalab:
-
-    VBoxManage modifyvm default --natpf1 "datalab,tcp,,8081,,8081"
+DataLab is built and packaged as a docker container. You will need [docker](http://docker.io) configured and running locally.
 
 If you want to build from source (e.g. you want to customize the packages in the container, or want the most up-to-date version), then clone the Datalab repo, build it and run it:
 
     git clone https://github.com/GoogleCloudPlatform/datalab.git
-    cd datalab
-    source ./tools/initenv.sh
-    rm -rf build/
-    cd sources/
-    ./build.sh
-    cd ../containers/datalab
-    ./build.sh
+    cd datalab/containers/datalab
     # Replace the MyProjectID value in the next line with your project ID
-    PROJECT_ID=MyProjectID ./run.sh
+    PROJECT_ID=MyProjectID
+    ./build.sh && ./run.sh
 
 Note: if you want to customize the container the place to start is in `containers/datalab/Dockerfile.in`.
 
@@ -46,7 +37,7 @@ On Windows in a command shell window (cmd.exe, not PowerShell) use:
     SET _id=MyProjectID
     docker run -it -p 8081:8080 -v "%_content%:/content" -e "PROJECT_ID=%_id%" gcr.io/cloud_datalab/datalab:local
 
-You can save the above to a text file with a .cmd extension to make a script. Don't forget to do the VirtualBox port mapping command above for Windows too; if you don't do this you won't be able to use localhost:8081 but will have to use the dynamic IP allocated by Docker! 
+You can save the above to a text file with a .cmd extension to make a script.
 
 Then open your browser to http://localhost:8081.
 
@@ -78,8 +69,8 @@ Make sure to set the project to the one you want to use for Datalab:
 
 You need to create a persistent disk for storing your notebooks. You can do that with:
 
-    ZONE=us-central1-a  # pick a zone here
-    SIZE=500GB  # Choose an appropriate size
+    ZONE=us-central1-a        # pick a zone here
+    SIZE=500GB                # Choose an appropriate size
     DISKNAME=my-datalab-disk  # Choose an appropriate name
 
     gcloud compute disks create --size=$SIZE --zone=$ZONE $DISKNAME
@@ -113,8 +104,8 @@ Then create a containers.yaml file. In the example below, replace IMAGE with the
 
 You can then use the YAML file to create a running compute instance on GCE:
 
-    LABEL=my-datalab  # pick a name here
-    ZONE=us-central1-a  # pick a zone here
+    LABEL=my-datalab           # pick a name here
+    ZONE=us-central1-a         # pick a zone here
     MACHINE_TYPE=n1-highmem-2  # pick a machine type here; we recommend decent memory but not many cores
 
     gcloud compute instances create $LABEL --image container-vm --metadata-from-file google-container-manifest=containers.yaml --zone $ZONE --machine-type $MACHINE_TPE --scopes cloud-platform
@@ -125,7 +116,7 @@ Expose the port through ssh tunneling:
 
 This will open a tunnel from localhost:8082 to the GCE instance. The tunnel will stay open until you close the SSH shell. If you have just created the instance then it has to do a docker pull to get the container which can take about four minutes on first run. You can check when Datalab is ready by running:
 
-    sudo docker ps
+    docker ps
 
 in the SSH shell. You should see one or two containers running; once there are two Datalab is ready.
 You can now connect to http://localhost:8082 on your local machine to start using Datalab.
