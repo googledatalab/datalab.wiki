@@ -7,6 +7,22 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
+### 11/1/2016 - v0.5.20161101 - Beta update #11
+
+New Features:
+
+- [Enabled ipywdigets](https://github.com/googledatalab/datalab/pull/1022)
+- [Reduced docker image size](https://github.com/googledatalab/datalab/pull/1034)
+- [Added MathJax by default to all notebooks](https://github.com/googledatalab/datalab/pull/1036)
+- [Added a dropdown menu for code cells to collapse, hide code, run and clear output](https://github.com/googledatalab/datalab/pull/1037)
+
+Bug fixes:
+
+- [Fixed a bug where Datalab wouldn't start if Github.com is unreachable or there's no Internet connection](https://github.com/googledatalab/datalab/pull/1031)
+- [Clear the complete marks from code cells when kernel is restarted](https://github.com/googledatalab/datalab/pull/1032)
+- [Fail the build script when one build step exits with non-zero](https://github.com/googledatalab/datalab/pull/1038)
+- [Fixed navigation links](https://github.com/googledatalab/datalab/pull/1040)
+
 ### 10/13/2016 - v0.5.20161013 - Beta update #10
 
 Bug fixes:
