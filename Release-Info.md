@@ -7,7 +7,7 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
-### 11/1/2016 - v0.5.20161101 - Beta update #11
+### 11/2/2016 - v0.5.20161102 - Beta update #11
 
 New Features:
 
