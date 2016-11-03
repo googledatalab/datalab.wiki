@@ -9,7 +9,7 @@ Details about what has changed in each release are below.
 
 ### 11/2/2016 - v0.5.20161102 - Beta update #11
 
-*Partially Rolledback*: The datalab-gateway image has been rolled back to the previous release due to [this issue](https://github.com/googledatalab/datalab/issues/1043). We will try another release once the root cause has been found and fixed.
+*Fully Rolledback*: This release has been rolled back to the previous release due to [this issue](https://github.com/googledatalab/datalab/issues/1043). We will try another release once the root cause has been found and fixed.
 
 New Features:
 
