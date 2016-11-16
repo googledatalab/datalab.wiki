@@ -24,7 +24,7 @@ Alternatively, you can use a prebuilt version of the container, although you may
     ID='MyProjectID'  # Set this to an appropriate project ID.
 
     eval $(docker-machine env default)  # This sets the Docker environment variables
-    docker run -it -p 8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" gcr.io/cloud-datalab/datalab:local
+    docker run -it -p 127.0.0.1:8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" gcr.io/cloud-datalab/datalab:local
 
 On Windows in a command shell window (cmd.exe, not PowerShell) use:
 
@@ -35,7 +35,7 @@ On Windows in a command shell window (cmd.exe, not PowerShell) use:
     SET _content=%_home%/Documents
     REM Replace the MyProjectID in the line below with your project ID
     SET _id=MyProjectID
-    docker run -it -p 8081:8080 -v "%_content%:/content" -e "PROJECT_ID=%_id%" gcr.io/cloud_datalab/datalab:local
+    docker run -it -p 127.0.0.1:8081:8080 -v "%_content%:/content" -e "PROJECT_ID=%_id%" gcr.io/cloud_datalab/datalab:local
 
 You can save the above to a text file with a .cmd extension to make a script.
 
@@ -51,11 +51,11 @@ The first time you open Datalab you will have to accept the EULA. You may also g
 
 If you want to use the same token file as gcloud creates (and thus avoid having to authenticate in Datalab entirely, provided you have done a `gcloud auth login` on your local machine), then as long as the gcloud credentials file is in the mapped-in volume you can do so by pointing to it with the GOOGLE_APPLICATION_CREDENTIALS environment variable. For example, on Mac/Linux you would change the `docker run` command to:
 
-    docker run -it -p 8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" -e "GOOGLE_APPLICATION_CREDENTIALS=~/.config/gcloud/credentials" gcr.io/cloud-datalab/datalab:local
+    docker run -it -p 127.0.0.1:8081:8080 -v "$CONTENT:/content" -e "PROJECT_ID=$ID" -e "GOOGLE_APPLICATION_CREDENTIALS=~/.config/gcloud/credentials" gcr.io/cloud-datalab/datalab:local
 
 On Windows this is a bit more tricky. You would need to map your home directory in as the content volume, not your Documents folder, as the gcloud credentials file is not stored under documents. In this case you could use:
 
-    docker run -it -p 8081:8080 -v "%_home%:/content" -e "PROJECT_ID=%_id%" -e "GOOGLE_APPLICATION_CREDENTIALS=%_home%/AppData/Roaming/gcloud/credentials" gcr.io/cloud_datalab/datalab:local
+    docker run -it -p 127.0.0.1:8081:8080 -v "%_home%:/content" -e "PROJECT_ID=%_id%" -e "GOOGLE_APPLICATION_CREDENTIALS=%_home%/AppData/Roaming/gcloud/credentials" gcr.io/cloud_datalab/datalab:local
  
 
 ## Using Datalab on GCE
