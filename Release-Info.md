@@ -10,6 +10,8 @@ Details about what has changed in each release are below.
 ### 12/09/2016 - v0.5.20161209 - Beta update #13
 *Fully Rolledback*: This release has been rolled back to the previous release due to an issue that caused Datalab to redirect to login and give a 404. We will try another release once the root cause has been found and fixed.
 
+The tracking bug for the issue is [here](https://github.com/googledatalab/datalab/issues/1073)
+
 ### 11/15/2016 - v0.5.20161115 - Beta update #12
 
 New Features:
