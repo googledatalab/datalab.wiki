@@ -7,6 +7,11 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
+### 12/10/2016 - v0.5.20161210 - Beta update #14
+*Fully Rolledback*: This release has been rolled back to the previous release (Beta update #12) due to an issue where the Datalab frontend could not communicate with kernel gateways.
+
+That bug was reported and is being tracked [here](https://github.com/googledatalab/datalab/issues/1083)
+
 ### 12/09/2016 - v0.5.20161209 - Beta update #13
 *Fully Rolledback*: This release has been rolled back to the previous release due to an issue that caused Datalab to redirect to login and give a 404. We will try another release once the root cause has been found and fixed.
 
