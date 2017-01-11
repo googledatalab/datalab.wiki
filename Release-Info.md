@@ -7,6 +7,15 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
+### 1/10/2017 - v0.5.20170110 - Beta update #15
+
+This release includes the changes from the previous two releases that were rolled back, along with fixes for the bugs that triggered those rollbacks.
+
+The only visible changes you should see with this release are in the notebook extensions Datalab provides:
+
+1. [Add the ability to set a default SQL dialect](https://github.com/googledatalab/pydatalab/pull/94)
+2. [Fix for an issue when combining %%chart with UDF queries](https://github.com/googledatalab/pydatalab/pull/116) 
+
 ### 12/10/2016 - v0.5.20161210 - Beta update #14
 *Fully Rolledback*: This release has been rolled back to the previous release (Beta update #12) due to an issue where the Datalab frontend could not communicate with kernel gateways.
 
