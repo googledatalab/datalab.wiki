@@ -7,6 +7,26 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
+### 1/25/2017 - v0.5.20170125 - Beta update #16
+
+New Features:
+
+1. [CLI option to enable automatic backups](https://github.com/googledatalab/datalab/pull/1121)
+2. [Automatically detect if websockets need to be proxied](https://github.com/googledatalab/datalab/pull/1120)
+3. [Support configuring user git email address for ungit](https://github.com/googledatalab/datalab/pull/1128)
+4. [Automatic integration with Google Cloud Source Repositories](https://github.com/googledatalab/datalab/pull/1132)
+5. [Option to shutdown VM from Datalab UI](https://github.com/googledatalab/datalab/pull/1130)
+6. [Added test framework using travis](https://github.com/googledatalab/datalab/pull/1115)
+7. [Use VM zone and name instead of ID for backups](https://github.com/googledatalab/datalab/pull/1137)
+8. [Restart SSH tunnel if it dies](https://github.com/googledatalab/datalab/pull/1148)
+
+Bug fixes:
+
+1. [Remove duplicate mount command from startup script](https://github.com/googledatalab/datalab/pull/1124)
+2. [Pop cell mini toolbar upward if there's not enough space downward](https://github.com/googledatalab/datalab/pull/1127)
+3. [Dark theme fixes](https://github.com/googledatalab/datalab/pull/1133)
+4. [Fix a bug when Datalab won't start if metadata server is down](https://github.com/googledatalab/datalab/pull/1147)
+
 ### 1/10/2017 - v0.5.20170110 - Beta update #15
 
 This release includes the changes from the previous two releases that were rolled back, along with fixes for the bugs that triggered those rollbacks.
