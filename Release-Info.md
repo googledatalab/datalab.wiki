@@ -7,7 +7,7 @@ Shutdown Datalab, run the following command, and then restart Datalab:
 
 Details about what has changed in each release are below.
 
-### 1/25/2017 - v0.5.20170125 - Beta update #16
+### 1/27/2017 - v0.5.20170127 - Beta update #16
 
 New Features:
 
@@ -19,6 +19,7 @@ New Features:
 6. [Added test framework using travis](https://github.com/googledatalab/datalab/pull/1115)
 7. [Use VM zone and name instead of ID for backups](https://github.com/googledatalab/datalab/pull/1137)
 8. [Restart SSH tunnel if it dies](https://github.com/googledatalab/datalab/pull/1148)
+9. [Upgrade to ungit 1.1.0](https://github.com/googledatalab/datalab/pull/1150)
 
 Bug fixes:
 
@@ -26,6 +27,9 @@ Bug fixes:
 2. [Pop cell mini toolbar upward if there's not enough space downward](https://github.com/googledatalab/datalab/pull/1127)
 3. [Dark theme fixes](https://github.com/googledatalab/datalab/pull/1133)
 4. [Fix a bug when Datalab won't start if metadata server is down](https://github.com/googledatalab/datalab/pull/1147)
+5. [Increase the size of the default VM boot disk](https://github.com/googledatalab/datalab/pull/1153)
+6. [Clean up backup tar ball to reclaim space](https://github.com/googledatalab/datalab/pull/1152)
+7. [Explicitly configure gcloud to use the test project in release validation tests](https://github.com/googledatalab/datalab/pull/1154)
 
 ### 1/10/2017 - v0.5.20170110 - Beta update #15
 
