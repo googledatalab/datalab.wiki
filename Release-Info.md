@@ -1,9 +1,10 @@
 Did you get here from the release notification and just want to know how to upgrade?
 
-
-Shutdown Datalab, run the following command, and then restart Datalab:
+If you are [running Datalab locally](https://cloud.google.com/datalab/docs/quickstarts/quickstart-local), then shutdown Datalab, run the following command, and restart Datalab:
 
     docker pull gcr.io/cloud-datalab/datalab:local
+
+If you are [running Datalab in a GCE VM](https://cloud.google.com/datalab/docs/quickstarts/quickstart-gcp-frontend), then go to the Cloud Console and reset the VM.
 
 Details about what has changed in each release are below.
 
