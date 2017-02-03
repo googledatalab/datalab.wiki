@@ -34,7 +34,7 @@ Details about what has changed in each release are below.
 
     `datalab create --no-launch-browser --image-name gcr.io/cloud-datalab/datalab:v1-pre-ga <vm-instance-name>`
 
-Once the instance is successfully created, use web-preview feature of cloud shell to map the desired port and then navigate to localhost:<selected-port> in a new browser tab.
+Once the instance is successfully created, use the web-preview feature of Cloud Shell to map the desired port and then navigate to localhost:<selected-port> in a new browser tab.
 
 **Caveats:**
 
