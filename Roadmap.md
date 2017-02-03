@@ -1,4 +1,5 @@
 # Roadmap
+_Predicting future is risky and predictions are often wrong. With that caveat, please read on ..._
 
 ## Q3 2015 - Initial beta
 
