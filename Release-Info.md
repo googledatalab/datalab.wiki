@@ -54,7 +54,7 @@ The VM instance name must start with a lowercase letter.
 
 2. TensorFlow version changed to 0.12 - contains breaking changes. Please excuse the "under construction" Machine Learning tutorials while update is in progress.
 
-2. PyDatalab libraries are not yet at GA version and do not cover planned breaking changes to take them to a stable version.
+2. PyDatalab libraries are not yet at GA version and do not cover planned breaking changes to take them to a stable version. In particular, work for ensuring full support for standard SQL in BigQuery and for an up-level experience with CloudML is in progress.
 
 
 ### 1/27/2017 - v0.5.20170127 - Beta update #16
