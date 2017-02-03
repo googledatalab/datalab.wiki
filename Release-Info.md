@@ -26,13 +26,23 @@ Details about what has changed in each release are below.
 
    `gcloud config set zone <selected-zone>`
 
-4. Run the following command to deploy Datalab to a GCE instance in your cloud project. Explicit image name is used only for the preview. Without that, you will get the mainline beta version. Charges for GCE VM will apply until you explicitly stop or delete the VM. VM instance name must start with a lowercase letter.
+**How to use it:**
+
+Run the following `datalab create` command to deploy Datalab to a GCE instance in your cloud project.
+
+An explicit image name is used only for the preview. Without that, you will get the mainline beta version.
+
+Charges for GCE VM will apply until you explicitly stop or delete the VM.
+
+The VM instance name must start with a lowercase letter.
+
+1. If you are not using Google Cloud Shell, run the following command:
 
     `datalab create --image-name gcr.io/cloud-datalab/datalab:v1-pre-ga <vm-instance-name>`
 
    Then navigate to 'localhost:8081' to connect to the newly deployed Datalab instance.
 
-5. If you are using Google Cloud Shell for running CLI, the following changes will be needed. 
+2. If you are using Google Cloud Shell, run the following command: 
 
     `datalab create --no-launch-browser --image-name gcr.io/cloud-datalab/datalab:v1-pre-ga <vm-instance-name>`
 
