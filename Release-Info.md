@@ -8,6 +8,43 @@ If you are [running Datalab in a GCE VM](https://cloud.google.com/datalab/docs/q
 
 Details about what has changed in each release are below.
 
+### 2/2/2017 - v0.5.20170202 - Pre-GA preview release
+
+*This is a new, non-default release with breaking changes. This will evolve into GA in the coming weeks*
+
+**How to get it:**
+
+1. Prerequisite: a client machine with gcloud installed and up-to-date. A cloud project with billing and GCE API enabled. See below for Google Cloud Shell.
+
+2. Install [Datalab CLI] (https://cloud.google.com/datalab/docs/quickstarts/quickstart-cli)
+
+    `gcloud components install datalab`
+
+3. Make sure that you have set project and zone in gcloud configuration. If not, you can set the values as follows:
+
+   `gcloud config set project <project-id>`
+
+   `gcloud config set zone <selected-zone>`
+
+4. Run the following command to deploy Datalab to a GCE instance in your cloud project. Explicit image name is used only for the preview. Without that, you will get the mainline beta version. Charges for GCE VM will apply until you explicitly stop or delete the VM. VM instance name must start with a lowercase letter.
+
+    `datalab create --image-name gcr.io/cloud-datalab/datalab:v1-pre-ga <vm-instance-name>`
+
+5. If you are using Google Cloud Shell for running CLI, the following changes will be needed. 
+
+    `datalab create --no-launch-browser --image-name gcr.io/cloud-datalab/datalab:v1-pre-ga <vm-instance-name>`
+
+Once the instance is successfully created, use web-preview feature of cloud shell to map the desired port and then navigate to localhost:<selected-port> in a new browser tab.
+
+**Caveats:**
+
+1. This is a non-mainline, alpha release for those who want to understand the direction of GA. Datalab deployed to GCE VM via CLI is going to be the primary and supported option. Those developing Datalab may use the local option but it will not be officially supported by Google Cloud Support.
+
+2. TensorFlow version changed to 0.12 - contains breaking changes. Please excuse the "under construction" Machine Learning tutorials while update is in progress.
+
+2. PyDatalab libraries are not yet at GA version and do not cover planned breaking changes to take them to a stable version.
+
+
 ### 1/27/2017 - v0.5.20170127 - Beta update #16
 
 New Features:
