@@ -34,7 +34,7 @@ An explicit image name is used only for the preview. Without that, you will get 
 
 Charges for GCE VM will apply until you explicitly stop or delete the VM.
 
-The VM instance name must start with a lowercase letter.
+The VM instance name is the name you would like to see in Cloud Console. It must start with a lowercase letter. You can create as many instances with distinct names as you like. But each VM is meant for a single user.
 
 1. If you are not using Google Cloud Shell, run the following command:
 
