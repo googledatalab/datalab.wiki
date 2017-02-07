@@ -24,7 +24,7 @@ Details about what has changed in each release are below.
 
    `gcloud config set project <project-id>`
 
-   `gcloud config set zone <selected-zone>`
+   `gcloud config set compute/zone <selected-zone>`
 
 **How to use it:**
 
