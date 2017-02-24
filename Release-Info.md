@@ -8,6 +8,19 @@ If you are [running Datalab in a GCE VM](https://cloud.google.com/datalab/docs/q
 
 Details about what has changed in each release are below.
 
+### 2/24/2017 - v0.5.20170224 - Beta update #17
+
+New Features:
+
+1. [Datalab CLI improvements](Pull requests: #1167,#1171,#1173,#1175,#1178,#1168,#1183,#1187,#1188,#1193,#1194,#1196,#1198,#1202,#1212,#1216)
+2. [TensorFlow version Upgrade to 1.0](https://github.com/googledatalab/datalab/pull/1200)
+
+Bug fixes:
+
+1. [Fix project_id from `gcloud config` in py3](https://github.com/googledatalab/pydatalab/pull/194)
+2. [Use http Keep-Alive, else BigQuery queries are ~seconds slower than necessary](https://github.com/googledatalab/pydatalab/pull/195)
+3. [Replace 127.0.0.1's with localhost to support IPv6-only machines](https://github.com/googledatalab/datalab/pull/1190)
+
 ### 2/2/2017 - v0.5.20170202 - Pre-GA preview release
 
 *This is a new, non-default release with breaking changes. This will evolve into GA in the coming weeks*
