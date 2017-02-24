@@ -12,7 +12,8 @@ Details about what has changed in each release are below.
 
 New Features:
 
-1. [Datalab CLI improvements](https://github.com/googledatalab/datalab/pull/1167) #1167,#1171,#1173,#1175,#1178,#1168,#1183,#1187,#1188,#1193,#1194,#1196,#1198,#1202,#1212,#1216
+1. [Datalab CLI improvements](https://github.com/googledatalab/datalab/pull/1167). 
+Pull Requests: #1167,#1171,#1173,#1175,#1178,#1168,#1183,#1187,#1188,#1193,#1194,#1196,#1198,#1202,#1212,#1216
 2. [TensorFlow version Upgrade to 1.0](https://github.com/googledatalab/datalab/pull/1200)
 
 Bug fixes:
