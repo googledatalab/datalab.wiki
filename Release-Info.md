@@ -4,7 +4,12 @@ If you are [running Datalab locally](https://cloud.google.com/datalab/docs/quick
 
     docker pull gcr.io/cloud-datalab/datalab:local
 
-If you are [running Datalab in a GCE VM](https://cloud.google.com/datalab/docs/quickstarts/quickstart-gcp-frontend), then go to the Cloud Console and reset the VM.
+If you are [running Datalab in a GCE VM using the `datalab` tool](https://cloud.google.com/datalab/docs/quickstarts/quickstart-cli), then run the following commands to recreate your VM with the newer image (while keeping the same persistent disk):
+
+```shell
+datalab delete --keep-disk ${VM-Name}
+datalab create ${VM-Name}
+```
 
 Details about what has changed in each release are below.
 
