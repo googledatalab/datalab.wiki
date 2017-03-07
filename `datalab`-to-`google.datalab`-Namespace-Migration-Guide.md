@@ -1,3 +1,5 @@
+[Under construction]
+
 As Datalab is moving out of BETA, the API surface has been reworked and polished into a new namespace package `google.datalab`. This page documents the notable differences between this new namespace and the old `datalab`, which is planned to be phased out.
 
 It's worth mentioning that, while this plan is in motion, the old `datalab` namespace is still included in the Datalab environment for backward compatibility, in order to allow existing notebooks to run without modification. However, migrating to the new namespace is highly encouraged in order to make use of ongoing support and new features.
