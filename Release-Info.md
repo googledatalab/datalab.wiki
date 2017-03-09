@@ -13,6 +13,21 @@ datalab create ${VM-Name}
 
 Details about what has changed in each release are below.
 
+### 3/8/2017 - v1.0 - Generally Available
+
+Google Cloud Datalab is now Generally Available for production use! It features:
+
+- Easy to set up in Google Cloud Platform(https://cloud.google.com/datalab/docs/quickstarts)
+
+- Two machine learning toolbox solutions(https://github.com/googledatalab/pydatalab/tree/master/solutionbox) (structured data and image classification) and various supporting libraries(https://github.com/googledatalab/pydatalab/tree/master/google/datalab/ml) which provides end-to-end and scalable machine learning solutions.
+
+- A set of new improved BigQuery APIs under namespace “google.datalab” and commands.
+
+- New notebooks showing APIs and commands of Storage, BigQuery, and Machine Learning.
+
+Special thanks to all the contributors!
+
+
 ### 2/24/2017 - v0.5.20170224 - Beta update #17
 
 New Features:
