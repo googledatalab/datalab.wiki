@@ -6,6 +6,8 @@ Feel free to fork, and work on your contribution. For larger ones, we appreciate
 
 Here are some ideas to get started.
 
+* **Existing Requests** - Issues currently looking for an external contributor are labelled with the "accepting pull requests" label.
+
 * **Identify issues** - you can start by identifying and filing issues along with details when you run into them, so we can collectively improve DataLab.
 
 * **Samples, samples, and samples** - we hope to build a gallery of interesting notebooks, that show how you can effectively use Cloud DataLab and Google Cloud Platform to do interesting things with data. Note that our samples are kept in a [different repository](https://github.com/googledatalab/notebooks).
