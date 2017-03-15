@@ -1,10 +1,25 @@
+# Upgrading
+
 Did you get here from the release notification and just want to know how to upgrade?
 
-If you are [running Datalab locally](https://cloud.google.com/datalab/docs/quickstarts/quickstart-local), then shutdown Datalab, run the following command, and restart Datalab:
+## Upgrading from a Beta install (any version prior to 20170308)
 
-    docker pull gcr.io/cloud-datalab/datalab:local
+Follow [the quickstart instructions](https://cloud.google.com/datalab/docs/quickstarts) to create
+a new instance using the `datalab create` command.
 
-If you are [running Datalab in a GCE VM using the `datalab` tool](https://cloud.google.com/datalab/docs/quickstarts/quickstart-cli), then run the following commands to recreate your VM with the newer image (while keeping the same persistent disk):
+Then, from your previous Datalab instance, copy your data to the new instance with this command (assuming that the name of your new instance is 'instance_name'):
+
+```shell
+gcloud compute copy-files \
+  /content/datalab \
+  datalab@instance_name:/mnt/disks/datalab-pd/datalab
+```
+
+Once you have confirmed that all of your data has been successfully copied to the new instance, you can shut down your old instance.
+
+## Upgrading a GA (version 20170308 or later) instance of Datalab to a new version
+
+If you [created a Datalab instance using the `datalab` tool](https://cloud.google.com/datalab/docs/quickstarts/quickstart-cli), then run the following commands to recreate your VM with the newer image (while keeping the same persistent disk):
 
 ```shell
 datalab delete --keep-disk ${VM-Name}
