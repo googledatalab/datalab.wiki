@@ -7,9 +7,10 @@ Did you get here from the release notification and just want to know how to upgr
 Follow [the quickstart instructions](https://cloud.google.com/datalab/docs/quickstarts) to create
 a new instance using the `datalab create` command.
 
-Then, from your previous Datalab instance, copy your data to the new instance with this command (assuming that the name of your new instance is 'instance_name'):
+Then, in your previous Datalab instance, run the following code cell to copy your data to the new instance (change 'instance_name' to be the name of your new instance):
 
-```shell
+```
+%%bash
 gcloud compute copy-files \
   /content/datalab \
   datalab@instance_name:/mnt/disks/datalab-pd/datalab
