@@ -48,6 +48,12 @@ Google Cloud Datalab is now Generally Available for production use! It features:
 
 - New notebooks showing APIs and commands of Storage, BigQuery, and Machine Learning.
 
+With this release, the following things have been deprecated:
+
+- The mode of running Datalab against a kernel gateway. Instead, use the `datalab create` command to create instances.
+
+- The "datalab.*" APIs. Instead, use the "google.datalab" APIs
+
 Special thanks to all the contributors!
 
 
