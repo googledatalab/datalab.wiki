@@ -18,6 +18,8 @@ gcloud compute copy-files \
 
 Once you have confirmed that all of your data has been successfully copied to the new instance, you can shut down your old instance.
 
+Note that with the GA release we no longer support running with a kernel-gateway as a backend.
+
 ## Upgrading a GA (version 20170308 or later) instance of Datalab to a new version
 
 If you [created a Datalab instance using the `datalab` tool](https://cloud.google.com/datalab/docs/quickstarts/quickstart-cli), then run the following commands to recreate your VM with the newer image (while keeping the same persistent disk):
