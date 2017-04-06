@@ -31,7 +31,10 @@ datalab create ${VM-Name}
 
 Details about what has changed in each release are below.
 
-### 3/8/2017 - v1.0 - Generally Available
+### 4/6/2017 - v1.1.0
+Please check the release notes on the [releases page](https://github.com/googledatalab/datalab/releases/tag/v1.1.0)
+
+### 3/8/2017 - v1.0.0 - Generally Available
 
 Google Cloud Datalab is now Generally Available for production use! It features:
 
