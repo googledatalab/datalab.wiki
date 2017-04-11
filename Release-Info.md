@@ -31,6 +31,9 @@ datalab create ${VM-Name}
 
 Details about what has changed in each release are below.
 
+### 4/11/2017 - v1.1.20170411
+Please check the release notes on the [releases page](https://github.com/googledatalab/datalab/releases/tag/v1.1.20170411)
+
 ### 4/6/2017 - v1.1.20170406
 Please check the release notes on the [releases page](https://github.com/googledatalab/datalab/releases/tag/v1.1.20170406)
 
