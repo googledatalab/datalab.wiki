@@ -4,6 +4,7 @@ This page outlines the steps to creating a working development environment for w
 This is a list of thing you'll need to setup ... more details on each further below.
 * Python 2.7.x, various python libraries for data analysis and datalab dependencies, and IPython 4.2.x
 * Node.js 0.12.x (the frontend web server is built in node.js) and supporting tools.
+* Bower and the Polymer CLI are used for building the new experimental UI.
 * Google Cloud SDK for all things Google Cloud Platform related.
 * Docker for creating and running the datalab container.
 
@@ -37,9 +38,9 @@ First install node.js. This installs the node and npm.
     # add to ~/.bashrc
     export PATH=~/tools/node/bin:$PATH
 
-Next install the TypeScript compiler (which compiles typescript into javascript):
+Next install the TypeScript compiler (which compiles typescript into javascript), Bower, and the Polymer CLI:
 
-    sudo npm install -g typescript
+    sudo npm install -g typescript bower polymer-cli
 
 ## Google Cloud SDK
 Additionally you'll need the Google Cloud SDK locally installed and configured.
