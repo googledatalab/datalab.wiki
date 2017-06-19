@@ -9,23 +9,7 @@ This is a list of thing you'll need to setup ... more details on each further be
 * Docker for creating and running the datalab container.
 
 ## Python
-On a Mac, the easiest way to perhaps get IPython and associated dependencies is to use a python distribution ... like the [miniconda](http://conda.pydata.org/miniconda.html). This allows easy setup of python and required dependencies. It includes dependencies like pandas and various python libraries. You'll want to install it and then update the packages to latest version (using the `conda update <name of package>` command).
-
-    # Mac
-    mkdir ~/tools
-    wget -O ~/tools/miniconda.sh \
-        http://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
-    chmod +x ~/tools/miniconda.sh && ~/tools/miniconda.sh
-    ~/tools/miniconda/bin/conda update -all -y
-    ~/tools/miniconda/bin/conda install -y \
-        pip ipython=4.2 jinja2 pyzmq tornado requests mock
-    ~/tools/miniconda/bin/pip install httplib2 oauth2client
-
-    # add to ~/.bashrc
-    export PATH=~/tools/miniconda/bin:$PATH
-
-    # Linux
-    Use https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh instead
+The easiest way to get python is to use a python distribution like [miniconda](http://conda.pydata.org/miniconda.html). This allows easy setup of python and required dependencies.
 
 ## Node.js
 First install node.js. This installs the node and npm.
