@@ -31,7 +31,7 @@ On a Mac, the easiest way to perhaps get IPython and associated dependencies is 
 First install node.js. This installs the node and npm.
 
     mkdir -p ~/tools/node
-    wget https://nodejs.org/dist/v0.12.7/node-v0.12.7-linux-x64.tar.gz -O node.tar.gz
+    wget -nv https://nodejs.org/dist/v6.10.0/node-v6.10.0-linux-x64.tar.gz -O node.tar.gz
     tar xzf node.tar.gz -C ~/tools/node --strip-components=1
     rm node.tar.gz
 
