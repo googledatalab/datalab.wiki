@@ -13,5 +13,4 @@ Welcome to the wiki for the DataLab repository. This wiki provides information a
 * [Development Environment](Development-Environment)
 * [Building and Running](Build-and-Run)
 * [Developer Workflow](Developer-Workflow)
-* [Releasing a Build](Releasing-a-Build)
 * [Python API documentation](http://googledatalab.github.io/pydatalab/)
