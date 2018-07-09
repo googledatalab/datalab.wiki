@@ -29,7 +29,13 @@ datalab delete --keep-disk ${VM-Name}
 datalab create ${VM-Name}
 ```
 
-Details about what has changed in each release are below.
+# Release details
+
+Details about what has changed in each release are tracked [the GitHub releases page](https://github.com/googledatalab/datalab/releases).
+
+# Older releases
+
+Releases prior to August 2017 were not tracked as GitHub releases. Instead, their details are below:
 
 ### 4/11/2017 - v1.1.20170411
 Please check the release notes on the [releases page](https://github.com/googledatalab/datalab/releases/tag/v1.1.20170411)
