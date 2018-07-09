@@ -27,6 +27,7 @@ Once you have built your modified image and tested it locally, you can also test
 First, tag your modified image and push it to the Google Container Registry:
 
     docker tag datalab gcr.io/${PROJECT_ID}/datalab
+    docker push gcr.io/${PROJECT_ID}/datalab
 
 Then, use the `--image-name` flag to use that image when launching your VM:
 
